@@ -1,0 +1,21 @@
+{
+  "name": "news-com-ly",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "منصة أخبار عربية بصرية — فيديوهات يوتيوب وخريطة تفاعلية",
+  "scripts": {
+    "fetch": "node scripts/fetch-videos.mjs",
+    "dev": "npm run fetch && vite --host 0.0.0.0",
+    "build": "npm run fetch && tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.16",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.5"
+  }
+}
