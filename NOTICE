@@ -1,15 +1,28 @@
-news.com.ly — Arabic visual news portal
+news.com.ly — Arabic cross-channel news intelligence board
 Copyright (C) 2026 Saif
 
 This project is an independent work. It is not affiliated with, endorsed by,
-or connected to World Monitor or www.worldmonitor.app.
+or connected to World Monitor or www.worldmonitor.app. The name and wordmark
+"World Monitor" belong to their respective owner and are not used here.
 
-The channel-catalog approach and the live-video source format were inspired by,
-and partially derived from:
+The interactive map and 3D globe architecture (WebGL map renderer with an
+HTML-marker layer, lazy renderer switching, and a globe.gl view with
+atmosphere, markers, rings and auto-rotation) was studied and adapted from:
 
   World Monitor — https://github.com/koala73/worldmonitor
   Copyright (C) koala73
   Licensed under the GNU Affero General Public License v3.0 (AGPL-3.0)
 
-The full license text is included in LICENSE. Source code for this deployment
-is available at https://github.com/Gamingmonster2/news.com.ly
+The full AGPL-3.0 license text is included in LICENSE. Source code for this
+deployment is available at https://github.com/Gamingmonster2/news.com.ly
+
+Additional open-source components used:
+
+  shadcn/ui component patterns — https://ui.shadcn.com (MIT)
+  Magic UI animation patterns  — https://magicui.design (MIT)
+  MapLibre GL JS               — https://maplibre.org (BSD-3-Clause)
+  globe.gl                     — https://github.com/vasturiano/globe.gl (MIT)
+  Radix UI primitives          — https://www.radix-ui.com (MIT)
+  Framer Motion                — https://www.framer.com/motion (MIT)
+  Lucide icons                 — https://lucide.dev (ISC)
+  CARTO basemaps / OpenStreetMap contributors (tile attribution shown in-app)
