@@ -6,7 +6,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const channelsPath = path.join(root, 'src/config/channels.json')
 const outDir = path.join(root, 'src/data')
 const outPath = path.join(outDir, 'videos.json')
-const PER_CHANNEL = 8
+const PER_CHANNEL = 18
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36'
 
 const decode = (value = '') =>
