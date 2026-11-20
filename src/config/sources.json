@@ -1,0 +1,97 @@
+{
+  "perChannel": 30,
+  "locales": [
+    {
+      "code": "ar",
+      "language": "ar",
+      "keywords": ["مال", "مالي", "مالية", "أسواق", "سوق", "بورصة", "سهم", "أسهم", "عملة", "عملات", "عملة رقمية", "دولار", "يورو", "درهم", "ريال", "بيتكوين", "كريبتو", "بنك", "مصرف", "فائدة", "تضخم", "شركة", "شركات", "ناشئة", "استثمار", "استثمارات", "تمويل", "صفقة", "اندماج", "طرح", "إدراج", "اكتتاب", "إيرادات", "أرباح", "خسائر", "سندات", "صندوق", "رأس مال", "ذكاء اصطناعي", "الذكاء الاصطناعي", "تقنية مالية", "روبوت", "رقائق", "شرائح", "إنفيديا", "نفط", "طاقة", "تجارة", "مدفوعات", "دفع", "مليون", "مليار", "بيانات", "مركز بيانات", "نموذج", "AI", "IPO", "crypto", "startup", "startups", "Nvidia", "OpenAI", "ChatGPT", "fintech", "business", "finance", "market", "invest", "stock", "billion", "deal", "CEO", "tech"],
+      "exclude": ["ترامب", "ترمب", "بايدن", "بوتين", "جين بينغ", "نتنياهو", "أردوغان", "الأسد", "حرب", "قتال", "ضربات", "ضربة", "صواريخ", "صاروخ", "مسيرات", "حوثي", "حوثيين", "إيران", "إسرائيل", "غزة", "أوكرانيا", "روسيا", "كوريا الشمالية", "اعتداء", "هجوم", "غارات", "قصف", "مناورات", "جيش", "عسكري", "عسكرية", "ناتو", "انتخابات", "انتخاب", "حكومة", "وزير", "وزراء", "رئيس", "برلمان", "مظاهرة", "احتجاج", "شرطة", "سجن", "محكمة", "قضية", "اتهام", "اغتيال", "مقتل", "قتل", "زلزال", "مباراة", "منتخب", "فيلم", "مسلسل", "أغنية", "ميتاً", "وفاة", "كورونا", "مترو", "راكب", "GTA", "لعبة", "ألعاب", "بلايستيشن"],
+      "channels": [
+        { "id": "asharq", "channelId": "UCxjpGbfoLy6oodYdiyzQE4g", "handle": "@AsharqBusiness", "name": "الشرق بلومبرغ", "category": "مال" },
+        { "id": "saudi-economy", "channelId": "UCghlbCS6Z5EzjoXohHfyZHw", "handle": "@SaudiEconomy", "name": "الاقتصاد السعودي", "category": "أسواق" },
+        { "id": "arab-economy", "channelId": "UCTU1fcYYFmMWb0dnJ8ui5ag", "handle": "@ArabEconomy", "name": "اقتصاد العرب", "category": "مال" },
+        { "id": "akhbar-almal", "channelId": "UCfkySQxqOL2584PSe6GTdQQ", "handle": "@AkhbarAlMal", "name": "أخبار المال العربي", "category": "تقنية" },
+        { "id": "finance-arabia", "channelId": "UCT8azAoZGtMBVFsPfEWWoAg", "handle": "@FinanceArabia", "name": "Finance Arabia", "category": "مال" },
+        { "id": "forbes-me", "channelId": "UC6ip3rb4w_LIq1Q8kJXcKlw", "handle": "@ForbesMiddleEast", "name": "Forbes Middle East", "category": "شركات" },
+        { "id": "almal-news", "channelId": "UCbtmS4a7w-gsq2My98wAqFQ", "handle": "@AlMalNews", "name": "جريدة المال", "category": "مال" },
+        { "id": "al-ahram-business", "channelId": "UCHEjiy0VumbME-WASaIDahQ", "handle": "@AlAhramBusiness", "name": "الأهرام بيزنس", "category": "مال" },
+        { "id": "arabian-biz", "channelId": "UCdqOPv2Q68yQWs2PxVyzyCQ", "handle": "@ArabianBusiness", "name": "Arabian Business", "category": "شركات" },
+        { "id": "khaleej", "channelId": "UCaeG9NIqdx-xcZGt7ETfkpA", "handle": "@KhaleejTimes", "name": "Khaleej Times", "category": "مال" }
+      ]
+    },
+    {
+      "code": "en",
+      "language": "en",
+      "keywords": ["market", "stocks", "stock", "crypto", "bitcoin", "ethereum", "fed", "interest rate", "inflation", "revenue", "earnings", "ipo", "merger", "acquisition", "startup", "funding", "valuation", "billion", "trillion", "artificial intelligence", "AI", "gpt", "openai", "anthropic", "nvidia", "chip", "semiconductor", "economy", "econom", "dollar", "euro", "yuan", "gold", "oil price", "tariff", "investment", "investor", "invest", "wall street", "nasdaq", "s&p", "bond", "yield", "bank", "fintech", "payment", "currency", "forex", "silicon valley", "data center", "cloud", "venture", "capital"],
+      "exclude": ["trump", "biden", "putin", "zelensky", "netanyahu", "xi jinping", "starmer", "congress", "senate", "election", "midterm", "elections", "voters", "poll", "government", "minister", "prime minister", "president", "war", "ukraine", "russia", "gaza", "israel", "hamas", "hezbollah", "iran", "missile", "missiles", "strike", "strikes", "attack", "attacks", "military", "army", "nato", "summit", "diplomacy", "ceasefire", "hostage", "killed", "murder", "pelicot", "gta6", "gaming", "gamer", "super bowl", "football", "nfl", "oscar", "celebrity", "messi"],
+      "channels": [
+        { "id": "cnbc", "channelId": "UCvJJ_dzjViJCoLf5uKUTwoA", "handle": "@CNBC", "name": "CNBC", "category": "Markets" },
+        { "id": "wsj", "channelId": "UCK7tptUDHh-RYDsdxO1-5QQ", "handle": "@WSJ", "name": "The Wall Street Journal", "category": "Markets" },
+        { "id": "techcrunch", "channelId": "UCCjyq_K1Xwfg8Lndy7lKMpA", "handle": "@TechCrunch", "name": "TechCrunch", "category": "AI" },
+        { "id": "bi", "channelId": "UCcyq283he07B7_KUX07mmtA", "handle": "@BusinessInsider", "name": "Business Insider", "category": "AI" },
+        { "id": "the-info", "channelId": "UCoKqUtcUtf8QPb0GWxe5e7Q", "handle": "@TheInformation", "name": "The Information", "category": "AI" },
+        { "id": "deepmind", "channelId": "UCP7jMXSY2xbc3KCAE0MHQ-A", "handle": "@GoogleDeepMind", "name": "Google DeepMind", "category": "AI" },
+        { "id": "2min", "channelId": "UCbfYPyITQ-7l4upoX8nvctg", "handle": "@TwoMinutePapers", "name": "Two Minute Papers", "category": "AI" },
+        { "id": "the-street", "handle": "@TheStreet", "name": "TheStreet", "category": "Markets" },
+        { "id": "yahoo-finance", "handle": "@YahooFinance", "name": "Yahoo Finance", "category": "Markets" },
+        { "id": "a16z", "handle": "@a16z", "name": "a16z", "category": "Startups" },
+        { "id": "market-watch", "handle": "@MarketWatch", "name": "MarketWatch", "category": "Markets" },
+        { "id": "investopedia", "handle": "@Investopedia", "name": "Investopedia", "category": "Markets" },
+        { "id": "ycombinator", "handle": "@YCombinator", "name": "Y Combinator", "category": "Startups" }
+      ]
+    },
+    {
+      "code": "fr",
+      "language": "fr",
+      "keywords": ["marché", "marchés", "actions", "bourse", "crypto", "bitcoin", "intérêt", "inflation", "entreprise", "entreprises", "société", "startup", "start-up", "licorne", "financement", "levée de fonds", "fonds", "capital-risque", "investissement", "investisseur", "intelligence artificielle", "IA", "tech", "puce", "semi-conducteur", "nvidia", "dollar", "euro", "banque", "bce", "croissance", "résultats", "chiffre d'affaires", "fusion", "acquisition", "introduction en bourse", "milliard", "économie", "emploi", "blockchain", "fintech", "business", "finance", "digital", "numérique", "innovation", "cloud", "robot", "données", "centre de données", "OpenAI", "ChatGPT", "market", "invest"],
+      "exclude": ["trump", "poutine", "biden", "zelensky", "netanyahu", "ukraine", "russie", "gaza", "israel", "hamas", "guerre", "hostilités", "hostilites", "missile", "missiles", "frappes", "attaque", "sommet", "élection", "elections", "gouvernement", "ministre", "président", "president", "parlement", "mobilisation", "manifestation", "colère", "jeunesse", "police", "tribunal", "meurtre", "procès", "pelicot", "ski", "football", "olympi", "gaming", "gamer", "GTA", "jeu vidéo", "smartphone", "iphone", "shorts", "messi", "espionne", "armées", "armée", "ministère", "défense", "animaux"],
+      "channels": [
+        { "id": "bourse-direct", "channelId": "UC2ZihF4dofkdGCWLJ2PydWA", "handle": "@BourseDirect", "name": "Bourse Direct", "category": "Marchés" },
+        { "id": "cryptoast", "channelId": "UCD9yJ3yOv6hCMeYLYAVi7zw", "handle": "@Cryptoast", "name": "Cryptoast", "category": "Crypto" },
+        { "id": "la-french-tech", "channelId": "UClOCxP-Wps_6qjxysO2yitg", "handle": "@LaFrenchTech", "name": "La French Tech", "category": "Startups" },
+        { "id": "bfm", "channelId": "UCUsBMOIUl_ad6JUOC16DpmQ", "handle": "@BFMBusiness", "name": "BFM Business", "category": "Marchés" },
+        { "id": "franceinfo", "channelId": "UCO6K_kkdP-lnSCiO3tPx7WA", "handle": "@Franceinfo", "name": "franceinfo", "category": "Économie" },
+        { "id": "cointribune", "channelId": "UCbX63AlGhyM_CYV5221UsXg", "handle": "@Cointribune", "name": "Cointribune", "category": "Crypto" },
+        { "id": "01net", "channelId": "UC6joDErOGcFJC1vHNSfsYQg", "handle": "@01net", "name": "01net", "category": "Tech" },
+        { "id": "rts", "channelId": "UClTOqr6qe-BmwwXDrcmuEhg", "handle": "@RTSInfo", "name": "RTS Info", "category": "Économie" },
+        { "id": "euronews-fr", "channelId": "UCW2QcKZiU8aUGg4yxCIditg", "handle": "@EuronewsFr", "name": "Euronews français", "category": "Économie" },
+        { "id": "lefigaro", "channelId": "UCCDz_XYeKWd0OIyjp95dqyQ", "handle": "@LeFigaro", "name": "Le Figaro", "category": "Marchés" },
+        { "id": "france24", "channelId": "UCCCPCZNChQdGa9EkATeye4g", "handle": "@France24", "name": "France 24", "category": "Économie" },
+        { "id": "franceculture", "channelId": "UCd5DKToXYTKAQ6khzewww2g", "handle": "@FranceCulture", "name": "France Culture", "category": "IA" },
+        { "id": "leparticulier", "channelId": "UC242F9dfHpZuifSKRavFJgA", "handle": "@LeParticulier", "name": "Le Particulier", "category": "Marchés" }
+      ]
+    },
+    {
+      "code": "zh",
+      "language": "zh",
+      "keywords": ["市场", "股市", "股票", "加密", "比特币", "数字货币", "区块链", "人工智能", "大模型", "算力", "算法", "芯片", "半导体", "英伟达", "融资", "上市", "投资", "创投", "估值", "市值", "经济", "美元", "人民币", "央行", "利率", "通胀", "营收", "财报", "利润", "创业", "公司", "企业", "基金", "指数", "增长", "出口", "贸易", "机器人", "自动驾驶", "新能源", "数据中心", "美股", "港股", "A股", "科创板", "科技股", "支付", "金融科技", "IPO", "AI", "Anthropic"],
+      "exclude": ["特朗普", "川普", "拜登", "普京", "泽连斯基", "内塔尼亚胡", "乌克兰", "俄罗斯", "以色列", "哈马斯", "加沙", "战争", "导弹", "袭击", "空袭", "冲突", "峰会", "外交", "领导人", "元首", "抗议", "示威", "警察", "法院", "判决", "谋杀", "足球", "电影", "新闻1+1", "游戏", "游戏时代", "手机", "发布会", "水怪", "生蚝", "睡眠", "动物"],
+      "channels": [
+        { "id": "us-stock-club", "channelId": "UC1ZHl6yHVQh579wq89_PoEA", "handle": "@美股研究社", "name": "美股研究社", "category": "市场" },
+        { "id": "wushi-finance", "channelId": "UC55ahPQ7m5iJdVWcOfmuE6g", "handle": "@巫师财经", "name": "巫师财经", "category": "公司" },
+        { "id": "value-invest", "channelId": "UCL3dCsL6w0bsP66huZ5tQ3g", "handle": "@价值投资", "name": "价值投资", "category": "投资" },
+        { "id": "qbitai", "channelId": "UCax_Z-k3j1ZQTe0cKmHYRWg", "handle": "@量子位", "name": "量子位", "category": "科技" },
+        { "id": "jiqizhixin", "channelId": "UCxHqe59AqfYyWk4cYZg4Iqg", "handle": "@机器之心", "name": "机器之心", "category": "科技" },
+        { "id": "ifeng-tech", "channelId": "UC7r1EcBC-zv-6apYGgVmFEw", "handle": "@ifengtech", "name": "凤凰科技", "category": "科技" }
+      ]
+    },
+    {
+      "code": "es",
+      "language": "es",
+      "keywords": ["mercado", "mercados", "acciones", "bolsa", "ibex", "criptomonedas", "bitcoin", "inflación", "tasas", "interés", "empresa", "empresas", "negocios", "startups", "financiación", "inversión", "inversor", "inteligencia artificial", "IA", "chips", "semiconductores", "nvidia", "dólar", "euro", "banco", "bce", "resultados", "ingresos", "fusión", "adquisición", "salida a bolsa", "economía", "finanzas", "financiero", "crecimiento", "millón", "mil millones", "empleo", "blockchain", "fintech", "digital", "innovación", "nube", "datos", "centro de datos", "pago", "pagos", "energía", "petróleo", "litio", "peso", "real", "brasil", "méxico", "OpenAI", "ChatGPT", "Anthropic", "market", "invest"],
+      "exclude": ["trump", "putin", "biden", "zelensky", "netanyahu", "ucrania", "rusia", "gaza", "israel", "hamas", "guerra", "misiles", "ataque", "ataques", "cumbre", "elecciones", "gobierno", "ministro", "presidente", "congreso", "protestas", "manifestaciones", "policía", "tribunal", "asesinato", "juicio", "fútbol", "mundial", "película", "crimen", "feijóo", "sánchez", "política", "ministra", "mitin", "superávit"],
+      "channels": [
+        { "id": "invertir-en-bolsa", "handle": "@InvertirEnBolsa", "name": "Invertir en Bolsa", "category": "Mercados" },
+        { "id": "cripto-noticias", "handle": "@CriptoNoticias", "name": "CriptoNoticias", "category": "Cripto" },
+        { "id": "portafolio-tv", "handle": "@PortafolioTV", "name": "Portafolio TV", "category": "Mercados" },
+        { "id": "expansion", "handle": "@Expansion", "name": "Expansión", "category": "Mercados" },
+        { "id": "bloomberg-linea", "handle": "@BloombergLinea", "name": "Bloomberg Línea", "category": "Mercados" },
+        { "id": "lavanguardia", "handle": "@LaVanguardia", "name": "La Vanguardia", "category": "Empresas" },
+        { "id": "libremercado", "handle": "@LibreMercado", "name": "Libre Mercado", "category": "Mercados" },
+        { "id": "bbc-mundo", "handle": "@BBCMundo", "name": "BBC Mundo", "category": "IA" },
+        { "id": "elpais", "handle": "@ElPais", "name": "EL PAÍS", "category": "Economía" },
+        { "id": "elmundo", "handle": "@ElMundo", "name": "El Mundo", "category": "Economía" }
+      ]
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.2.0",
   "type": "module",
-  "description": "Arabic cross-channel news intelligence board with interactive WebGL map and 3D globe",
+  "description": "Multilingual money and AI intelligence dashboard with cross-channel comparison, interactive OSM map, 3D globe and a daily video archive",
   "scripts": {
     "fetch": "node scripts/fetch-videos.mjs",
     "dev": "npm run fetch && vite --host 0.0.0.0",

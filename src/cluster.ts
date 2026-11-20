@@ -12,7 +12,7 @@ export interface Cluster {
 }
 
 const STOP = new Set(
-  `في من على عن إلى مع هذا هذه ذلك التي الذي الذين كان كانت قد بعد قبل بين كل بعض هناك هنا كما لكن أو ما لا لم لن إن أن هو هي هم هن ثم أيضا فقط منذ حتى عند لدى داخل خارج ضد نحو حول عبر خلال نفسه نفسها جميع كلها أخرى آخر قال قالت قالوا يقول تقول أكد أكدت أوضح أشار وفقا بحسب حسب تقرير اخبار خبر فيديو مباشر بث قناة هناك هنا فقط لان لذلك الان بينما هذا هذه اول اخرين جديد جديده جديده كبيره صغيره special report breaking news the and for with from this that are was were has have its into their they them our your his her not but`.split(
+  `في من على عن إلى مع هذا هذه ذلك التي الذي الذين كان كانت قد بعد قبل بين كل بعض هناك هنا كما لكن أو ما لا لم لن أن هو هي هم هن ثم أيضا فقط منذ حتى عند لدى داخل خارج ضد نحو حول عبر خلال نفسه نفسها جميع كلها أخرى آخر قال قالت قالوا يقول تقول أكد أكدت أوضح أشار وفقا بحسب حسب تقرير اخبار خبر فيديو مباشر بث قناة لان لذلك الان بينما اول اخرين جديد جديده كبيره صغيره special report breaking news the and for with from this that are was were has have its into their they them our your his her not but what why how who which when where will could would should just now buy wait live future first last year years day days week month le la les de des du un une et en pour avec sur dans ce cette ces que qui au aux par plus pas ne est sont il elle on nous vous ils elles el los las del y con por para sobre quien como mas menos no es son esta este estos estas al lo su sus se`.split(
     /\s+/,
   ),
 )
@@ -35,14 +35,27 @@ const cleanToken = (value: string): string =>
     .replace(/^ال/, '')
     .replace(/^[0-9]+$/, '')
 
+const isCjkToken = (token: string): boolean => /[\u3400-\u9fff]/u.test(token)
+
 function tokensOf(title: string): string[] {
-  const clean = title.replace(/[«»"'،,.!؟?؛:()\[\]{}|\\/]+/g, ' ')
-  const rawParts = clean.split(/\s+/)
-  const normParts = normalize(clean).split(/\s+/)
+  const clean = title.replace(/[«»"'’'،,.!؟?؛:()\[\]{}|\\/]+/g, ' ')
+  const normalized = normalize(clean)
+  const rawParts = clean.replace(/[\u3400-\u9fff]+/gu, ' ').split(/\s+/)
+  const normParts = normalized.replace(/[\u3400-\u9fff]+/gu, ' ').split(/\s+/)
   const tokens = new Set<string>()
-  normParts.forEach((normalized, index) => {
-    const token = cleanToken(normalized)
-    if (token.length < 3 || STOP.has(token)) return
+
+  // Chinese has no spaces: use overlapping character bigrams so two headlines
+  // about the same company/event can actually be grouped together.
+  for (const run of normalized.match(/[\u3400-\u9fff]{2,}/gu) ?? []) {
+    for (let index = 0; index < run.length - 1; index++) {
+      const gram = run.slice(index, index + 2)
+      if (!STOP.has(gram)) tokens.add(gram)
+    }
+  }
+
+  normParts.forEach((normalizedPart, index) => {
+    const token = cleanToken(normalizedPart)
+    if (!token || token.length < 3 || STOP.has(token)) return
     tokens.add(token)
     const raw = rawParts[index] || token
     const forms = displayNames.get(token) ?? new Map<string, number>()
@@ -79,7 +92,11 @@ export function buildClusters(videos: Video[]): Cluster[] {
   }
 
   const anchors = [...df.entries()]
-    .filter(([token, count]) => token.length >= 4 && count >= 2 && count <= Math.ceil(total * 0.6))
+    .filter(([token, count]) => {
+      const minLength = isCjkToken(token) ? 2 : 4
+      const maxShare = isCjkToken(token) ? 0.8 : 0.6
+      return token.length >= minLength && count >= 2 && count <= Math.ceil(total * maxShare)
+    })
     .sort((a, b) => b[1] - a[1] || weight(b[0]) - weight(a[0]))
     .slice(0, 45)
     .map(([token]) => token)

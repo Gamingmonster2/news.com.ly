@@ -1,8 +1,10 @@
 import { useEffect, useRef } from 'react'
 import Globe from 'globe.gl'
-import { GLOBE_TEXTURES, LIBYAN_CITIES } from '@/config/geo'
+import { GLOBE_TEXTURES, type Place } from '@/config/geo'
 
 interface Props {
+  center: { lat: number; lng: number; altitude: number }
+  places: Place[]
   activeCity: string | null
   counts: Record<string, number>
   onCityClick: (city: string) => void
@@ -17,7 +19,7 @@ interface GlobePoint {
   size: number
 }
 
-export function GlobeView({ activeCity, counts, onCityClick }: Props) {
+export function GlobeView({ center, places, activeCity, counts, onCityClick }: Props) {
   const container = useRef<HTMLDivElement>(null)
   const globeRef = useRef<InstanceType<typeof Globe> | null>(null)
   const onCityClickRef = useRef(onCityClick)
@@ -51,17 +53,8 @@ export function GlobeView({ activeCity, counts, onCityClick }: Props) {
     controls.enableDamping = true
     controls.dampingFactor = 0.08
 
-    const points: GlobePoint[] = LIBYAN_CITIES.map((city) => ({
-      lat: city.lat,
-      lng: city.lng,
-      name: city.name,
-      count: 0,
-      color: '#e8b23a',
-      size: 0.16 + (city.weight ?? 1) * 0.035,
-    }))
-
     globe
-      .pointsData(points)
+      .pointsData([])
       .pointLat('lat')
       .pointLng('lng')
       .pointColor('color')
@@ -95,33 +88,32 @@ export function GlobeView({ activeCity, counts, onCityClick }: Props) {
     const globe = globeRef.current
     if (!globe) return
 
-    const points: GlobePoint[] = LIBYAN_CITIES.map((city) => {
-      const count = counts[city.name] ?? 0
-      const isActive = city.name === activeCity
+    const points: GlobePoint[] = places.map((place, index) => {
+      const count = counts[place.name] ?? 0
+      const isActive = place.name === activeCity
       return {
-        lat: city.lat,
-        lng: city.lng,
-        name: city.name,
+        lat: place.lat,
+        lng: place.lng,
+        name: place.name,
         count,
-        size: (isActive ? 0.4 : 0.16) + (city.weight ?? 1) * 0.035,
+        size: (isActive ? 0.4 : 0.14) + (index < 3 ? 0.05 : 0.02),
         color: isActive ? '#2ac5a6' : count > 0 ? '#e8b23a' : '#64748b',
       }
     })
     globe.pointsData(points)
 
-    const active = LIBYAN_CITIES.find((city) => city.name === activeCity)
+    const active = places.find((place) => place.name === activeCity)
     globe.ringsData(active ? [{ lat: active.lat, lng: active.lng }] : [])
+  }, [places, counts, activeCity])
 
-    if (active) {
-      globe.pointOfView({ lat: active.lat, lng: active.lng, altitude: 2.1 }, 900)
-      const controls = globe.controls() as { autoRotate: boolean }
-      controls.autoRotate = false
-    } else {
-      globe.pointOfView({ lat: 29, lng: 17, altitude: 2.6 }, 900)
-      const controls = globe.controls() as { autoRotate: boolean }
-      controls.autoRotate = true
-    }
-  }, [activeCity, counts])
+  useEffect(() => {
+    const globe = globeRef.current
+    if (!globe) return
+    const target = center
+    globe.pointOfView({ lat: target.lat, lng: target.lng, altitude: target.altitude }, 900)
+    const controls = globe.controls() as { autoRotate: boolean }
+    controls.autoRotate = !activeCity
+  }, [center, activeCity])
 
   return <div ref={container} className="h-full w-full" />
 }

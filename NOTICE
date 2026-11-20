@@ -1,4 +1,4 @@
-news.com.ly — Arabic cross-channel news intelligence board
+news.com.ly — multilingual money & AI intelligence dashboard
 Copyright (C) 2026 Saif
 
 This project is an independent work. It is not affiliated with, endorsed by,
@@ -16,13 +16,27 @@ atmosphere, markers, rings and auto-rotation) was studied and adapted from:
 The full AGPL-3.0 license text is included in LICENSE. Source code for this
 deployment is available at https://github.com/Gamingmonster2/news.com.ly
 
-Additional open-source components used:
+Map and geodata
+
+  MapLibre GL JS          — https://maplibre.org (BSD-3-Clause)
+  OpenFreeMap             — https://openfreemap.org (OSM vector tiles, no API key)
+  OpenMapTiles schema     — https://www.openmaptiles.org
+  © OpenStreetMap contributors — https://www.openstreetmap.org/copyright
+
+The map uses the free OpenFreeMap "fiord" vector style and adds a fill-extrusion
+layer for 3D buildings from the same open vector source. Attribution is shown
+in the map control. No CARTO, Mapbox, API key, or credit card is used.
+
+Other open-source components and services
 
   shadcn/ui component patterns — https://ui.shadcn.com (MIT)
   Magic UI animation patterns  — https://magicui.design (MIT)
-  MapLibre GL JS               — https://maplibre.org (BSD-3-Clause)
   globe.gl                     — https://github.com/vasturiano/globe.gl (MIT)
   Radix UI primitives          — https://www.radix-ui.com (MIT)
   Framer Motion                — https://www.framer.com/motion (MIT)
   Lucide icons                 — https://lucide.dev (ISC)
-  CARTO basemaps / OpenStreetMap contributors (tile attribution shown in-app)
+
+Feeds and market data are fetched at build time or by the daily GitHub Actions
+workflow from public endpoints (YouTube RSS, open.er-api.com and CoinGecko).
+The archived result is committed under src/data/archive/ and stays visible on
+the site instead of being replaced on each refresh.

@@ -1,5 +1,4 @@
-import { useEffect, useRef } from 'react'
-import { useInView, useMotionValue, useSpring } from 'framer-motion'
+import { useEffect, useState } from 'react'
 
 interface NumberTickerProps {
   value: number
@@ -9,6 +8,14 @@ interface NumberTickerProps {
   className?: string
 }
 
+const format = (value: number, decimalPlaces: number): string =>
+  new Intl.NumberFormat('en-US', {
+    minimumFractionDigits: decimalPlaces,
+    maximumFractionDigits: decimalPlaces,
+  }).format(value)
+
+// Counts up on mount without relying on IntersectionObserver, which can stay
+// dormant in embedded/background tabs and leave the hero showing "0".
 export function NumberTicker({
   value,
   direction = 'up',
@@ -16,31 +23,31 @@ export function NumberTicker({
   decimalPlaces = 0,
   className,
 }: NumberTickerProps) {
-  const ref = useRef<HTMLSpanElement>(null)
-  const motionValue = useMotionValue(direction === 'down' ? value : 0)
-  const springValue = useSpring(motionValue, { damping: 60, stiffness: 100 })
-  const isInView = useInView(ref, { once: true, margin: '0px' })
+  const [display, setDisplay] = useState(value)
 
   useEffect(() => {
-    if (isInView) {
-      const timer = setTimeout(() => {
-        motionValue.set(direction === 'down' ? 0 : value)
-      }, delay * 1000)
-      return () => clearTimeout(timer)
+    let frame = 0
+    let timer = 0
+    const startAt = performance.now() + delay * 1000
+    const duration = 900
+
+    const step = (now: number) => {
+      const progress = Math.min(1, Math.max(0, (now - startAt) / duration))
+      const eased = 1 - Math.pow(1 - progress, 3)
+      const current = direction === 'down' ? value * (1 - eased) : value * eased
+      setDisplay(current)
+      if (progress < 1) frame = requestAnimationFrame(step)
     }
-  }, [motionValue, isInView, delay, value, direction])
 
-  useEffect(() => {
-    const unsubscribe = springValue.on('change', (latest) => {
-      if (ref.current) {
-        ref.current.textContent = Intl.NumberFormat('en-US', {
-          minimumFractionDigits: decimalPlaces,
-          maximumFractionDigits: decimalPlaces,
-        }).format(latest)
-      }
-    })
-    return unsubscribe
-  }, [springValue, decimalPlaces])
+    timer = window.setTimeout(() => {
+      frame = requestAnimationFrame(step)
+    }, delay * 1000)
 
-  return <span ref={ref} className={className}>{direction === 'down' ? value : 0}</span>
+    return () => {
+      window.clearTimeout(timer)
+      cancelAnimationFrame(frame)
+    }
+  }, [value, direction, delay])
+
+  return <span className={className}>{format(display, decimalPlaces)}</span>
 }

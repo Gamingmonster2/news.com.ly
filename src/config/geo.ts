@@ -5,6 +5,8 @@ export interface City {
   weight?: number
 }
 
+export type Place = City
+
 export const LIBYAN_CITIES: City[] = [
   { name: 'طرابلس', lat: 32.8872, lng: 13.1913, weight: 5 },
   { name: 'بنغازي', lat: 32.1173, lng: 20.0832, weight: 4 },
@@ -23,9 +25,9 @@ export const LIBYAN_CITIES: City[] = [
 export const cityByName = (name: string): City | undefined =>
   LIBYAN_CITIES.find((city) => city.name === name)
 
-export const DARK_TILES = 'https://basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png'
-export const TILE_ATTRIBUTION =
-  '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+// OpenFreeMap serves OpenStreetMap vector tiles with no API key, no account and
+// no request limits. Style docs: https://openfreemap.org/quick_start/
+export const MAP_STYLE_URL = 'https://tiles.openfreemap.org/styles/fiord'
 
 export const GLOBE_TEXTURES = {
   globe: 'https://unpkg.com/three-globe/example/img/earth-dark.jpg',
