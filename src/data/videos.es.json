@@ -1,9 +1,39 @@
 {
-  "generatedAt": "2026-11-20T22:06:49.609Z",
+  "generatedAt": "2026-11-21T13:55:43.900Z",
   "locale": "es",
-  "archivedVideos": 33,
-  "lastAddedAt": null,
+  "archivedVideos": 35,
+  "lastAddedAt": "2026-11-21",
   "videos": [
+    {
+      "id": "EO24EQDmjUk",
+      "title": "¿Cómo proteger tu bitcoin cuando todo está en riesgo? con Charlie Stevens | SDE | Ep56",
+      "published": "2026-11-21T08:00:26+00:00",
+      "thumb": "https://i.ytimg.com/vi/EO24EQDmjUk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=EO24EQDmjUk",
+      "live": false,
+      "sourceId": "cripto-noticias",
+      "channelId": "UC0vGJjvMqsnmKo2A5pZ4scA",
+      "channelName": "CriptoNoticias",
+      "category": "Cripto",
+      "locale": "es",
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21"
+    },
+    {
+      "id": "rZIavEP7nL8",
+      "title": "Sheinbaum DEFIENDE la SOBERANÍA de México durante el desfile del 20 de noviembre | EL PAÍS",
+      "published": "2026-11-21T03:00:57+00:00",
+      "thumb": "https://i.ytimg.com/vi/rZIavEP7nL8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rZIavEP7nL8",
+      "live": false,
+      "sourceId": "elpais",
+      "channelId": "UCnsvJeZO4RigQ898WdDNoBw",
+      "channelName": "EL PAÍS",
+      "category": "Economía",
+      "locale": "es",
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-11-21"
+    },
     {
       "id": "X-yYBWBKFZA",
       "title": "¿Puede ESPAÑA liderar el panorama de EXPORTACIÓN de ENERGÍA?",
