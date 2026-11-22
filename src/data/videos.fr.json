@@ -1,9 +1,54 @@
 {
-  "generatedAt": "2026-11-21T13:55:38.531Z",
+  "generatedAt": "2026-11-22T13:49:06.857Z",
   "locale": "fr",
-  "archivedVideos": 54,
-  "lastAddedAt": "2026-11-21",
+  "archivedVideos": 57,
+  "lastAddedAt": "2026-11-22",
   "videos": [
+    {
+      "id": "KnzvGaPWN6A",
+      "title": "\"La proximité, c’est super !\" : Les camionnettes d’épicerie solidaire de la Banque alimentaire",
+      "published": "2026-11-22T12:36:12+00:00",
+      "thumb": "https://i.ytimg.com/vi/KnzvGaPWN6A/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=KnzvGaPWN6A",
+      "live": false,
+      "sourceId": "franceinfo",
+      "channelId": "UCO6K_kkdP-lnSCiO3tPx7WA",
+      "channelName": "franceinfo",
+      "category": "Économie",
+      "locale": "fr",
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-11-22"
+    },
+    {
+      "id": "U9mYrm0DM90",
+      "title": "Jensen Huang voulait revenir à la tête de Nvidia…",
+      "published": "2026-11-22T06:30:04+00:00",
+      "thumb": "https://i.ytimg.com/vi/U9mYrm0DM90/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=U9mYrm0DM90",
+      "live": false,
+      "sourceId": "01net",
+      "channelId": "UC6joDErOGcFJC1vHNSfsYQg",
+      "channelName": "01net",
+      "category": "Tech",
+      "locale": "fr",
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-11-22"
+    },
+    {
+      "id": "jXYcNOAbExw",
+      "title": "COP31 à Antalya : bras de fer autour des énergies fossiles et des financements • FRANCE 24",
+      "published": "2026-11-21T17:02:32+00:00",
+      "thumb": "https://i.ytimg.com/vi/jXYcNOAbExw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=jXYcNOAbExw",
+      "live": false,
+      "sourceId": "france24",
+      "channelId": "UCCCPCZNChQdGa9EkATeye4g",
+      "channelName": "France 24",
+      "category": "Économie",
+      "locale": "fr",
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-11-22"
+    },
     {
       "id": "t_3o5M9T5LA",
       "title": "Un chercheur d'Anthropic affirme avoir résolu l'un des plus célèbres problèmes du monde grâce à l'IA",
@@ -77,7 +122,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "TLDPBE0r6nA",
@@ -122,7 +167,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "typV8lIG4Y4",
@@ -152,7 +197,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "3uL2q1fKJuw",
@@ -167,7 +212,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "eiOMf6CWUp8",
@@ -182,7 +227,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "3EgrGcTfuM0",
@@ -197,7 +242,7 @@
       "category": "IA",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "PSswQhdrAxo",
@@ -227,7 +272,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "KCCx8UX_pQc",
@@ -257,7 +302,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "-Bzecu6_85w",
@@ -272,7 +317,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "S-l2Iemp1pM",
@@ -287,7 +332,7 @@
       "category": "Tech",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "6y5RM8QiFkc",
@@ -317,7 +362,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "DzuliMiMTL8",
@@ -332,7 +377,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "8Ry-w1NyT0M",
@@ -347,7 +392,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "km8kH-ZHm94",
@@ -362,7 +407,7 @@
       "category": "Économie",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "wJzTFSwO9Lc",
@@ -377,7 +422,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "jUf9ncoV7WY",
@@ -392,7 +437,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "WfPY6RLJD9A",
@@ -407,7 +452,7 @@
       "category": "Tech",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "_w_qPsZayug",
@@ -422,7 +467,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "gj02eb619B4",
@@ -437,7 +482,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "aDOI0c3NYEk",
@@ -452,7 +497,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "40L37LYIIkw",
@@ -467,7 +512,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "sH8SfTqNbdI",
@@ -482,7 +527,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "al6N6dikUDA",
@@ -497,7 +542,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "6NFRbbPpbx8",
@@ -512,7 +557,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "s64fL3RVgII",
@@ -527,7 +572,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "DSubxLdDAN0",
@@ -542,7 +587,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "OD92eq1H8sc",
@@ -557,7 +602,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "rGBOLw_1etQ",
@@ -572,7 +617,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "MEDuRo7ZN_Q",
@@ -587,7 +632,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "01pBfcddm_s",
@@ -602,7 +647,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "h_L370maUpE",
@@ -617,7 +662,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "UxifdSdC8DQ",
@@ -632,7 +677,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "KxwvhTi7KOM",
@@ -647,7 +692,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "3bMcFQNhkYI",
@@ -662,7 +707,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "KQmVe9EjY0A",
@@ -677,7 +722,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "bAt1bgFItB8",
@@ -692,7 +737,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "daP70qUL3NI",
@@ -707,7 +752,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "uRfXlhyI-8g",
@@ -722,7 +767,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "lZWvJOO7li4",
@@ -737,7 +782,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "hSi-qyQLscg",
@@ -752,7 +797,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "OVsVRbNcpu0",
@@ -767,7 +812,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "2ve0i846N6E",
@@ -782,7 +827,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "jo-8Js1-f08",
@@ -797,7 +842,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     },
     {
       "id": "zkmRin0O3l8",
@@ -812,7 +857,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-21"
+      "lastSeen": "2026-11-22"
     }
   ],
   "channels": [

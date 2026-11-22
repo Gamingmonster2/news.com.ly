@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-22",
+  "locale": "es",
+  "kind": "daily",
+  "count": 2,
+  "videos": [
+    {
+      "id": "pil5AtUllGw",
+      "title": "Bitcoin es el punto de convergencia del dinero global",
+      "published": "2026-11-21T18:00:13+00:00",
+      "thumb": "https://i.ytimg.com/vi/pil5AtUllGw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=pil5AtUllGw",
+      "live": false,
+      "sourceId": "cripto-noticias",
+      "channelId": "UC0vGJjvMqsnmKo2A5pZ4scA",
+      "channelName": "CriptoNoticias",
+      "category": "Cripto",
+      "locale": "es",
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-11-22"
+    },
+    {
+      "id": "Na93akmBJwQ",
+      "title": "Anthropic borra casi todas las ganancias de su salida a bolsa en un solo día",
+      "published": "2026-11-21T15:00:47+00:00",
+      "thumb": "https://i.ytimg.com/vi/Na93akmBJwQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Na93akmBJwQ",
+      "live": false,
+      "sourceId": "bloomberg-linea",
+      "channelId": "UCt4iMhUHxnKfxJXIW36Y4Rw",
+      "channelName": "Bloomberg Línea",
+      "category": "Mercados",
+      "locale": "es",
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-11-22"
+    }
+  ]
+}

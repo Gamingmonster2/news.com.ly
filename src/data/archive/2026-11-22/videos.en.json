@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-22",
+  "locale": "en",
+  "kind": "daily",
+  "count": 1,
+  "videos": [
+    {
+      "id": "sxtXz24odps",
+      "title": "A First Look Inside The Fed’s New AI Task Force",
+      "published": "2026-11-21T15:00:03+00:00",
+      "thumb": "https://i.ytimg.com/vi/sxtXz24odps/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=sxtXz24odps",
+      "live": false,
+      "sourceId": "cnbc",
+      "channelId": "UCvJJ_dzjViJCoLf5uKUTwoA",
+      "channelName": "CNBC",
+      "category": "Markets",
+      "locale": "en",
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-11-22"
+    }
+  ]
+}
