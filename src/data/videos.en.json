@@ -1,12 +1,72 @@
 {
-  "generatedAt": "2026-11-22T13:49:05.100Z",
+  "generatedAt": "2026-11-23T16:54:47.712Z",
   "locale": "en",
-  "archivedVideos": 90,
-  "lastAddedAt": "2026-11-22",
+  "archivedVideos": 94,
+  "lastAddedAt": "2026-11-23",
   "videos": [
     {
+      "id": "KYcVWXhgKBc",
+      "title": "Nvidia brought him back, and its own investigation is still running | The 8:30",
+      "published": "2026-11-23T16:11:17+00:00",
+      "thumb": "https://i.ytimg.com/vi/KYcVWXhgKBc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=KYcVWXhgKBc",
+      "live": false,
+      "sourceId": "yahoo-finance",
+      "channelId": "UCEAZeUIeJs0IjQiqTCdVSIg",
+      "channelName": "Yahoo Finance",
+      "category": "Markets",
+      "locale": "en",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-11-23"
+    },
+    {
+      "id": "RwYz8XhZiu0",
+      "title": "Why OpenAI Acquired a Biotech Startup",
+      "published": "2026-11-23T15:30:33+00:00",
+      "thumb": "https://i.ytimg.com/vi/RwYz8XhZiu0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=RwYz8XhZiu0",
+      "live": false,
+      "sourceId": "a16z",
+      "channelId": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channelName": "a16z",
+      "category": "Startups",
+      "locale": "en",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-11-23"
+    },
+    {
+      "id": "5ntFIBfH9yg",
+      "title": "The Nvidia CEO Situation: What You Need to Know Now | The 8:30",
+      "published": "2026-11-23T14:31:59+00:00",
+      "thumb": "https://i.ytimg.com/vi/5ntFIBfH9yg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=5ntFIBfH9yg",
+      "live": false,
+      "sourceId": "yahoo-finance",
+      "channelId": "UCEAZeUIeJs0IjQiqTCdVSIg",
+      "channelName": "Yahoo Finance",
+      "category": "Markets",
+      "locale": "en",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-11-23"
+    },
+    {
+      "id": "1jPdehG3Hms",
+      "title": "Claude AI Solved The Secret Of Black Holes",
+      "published": "2026-11-23T07:37:52+00:00",
+      "thumb": "https://i.ytimg.com/vi/1jPdehG3Hms/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=1jPdehG3Hms",
+      "live": false,
+      "sourceId": "2min",
+      "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channelName": "Two Minute Papers",
+      "category": "AI",
+      "locale": "en",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-11-23"
+    },
+    {
       "id": "sxtXz24odps",
-      "title": "A First Look Inside The Fed’s New AI Task Force",
+      "title": "How the Fed Is Preparing For AI’s Economic Impact",
       "published": "2026-11-21T15:00:03+00:00",
       "thumb": "https://i.ytimg.com/vi/sxtXz24odps/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=sxtXz24odps",
@@ -17,7 +77,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "xvpLYkuFQ3A",
@@ -32,7 +92,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "5S2bMXuWg-I",
@@ -47,11 +107,11 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "gBKxEjna78c",
-      "title": "Carta CEO Henry Ward: Who Actually Wins When the AI Trade Cracks?",
+      "title": "Who Actually Wins When the AI Trade Cracks?",
       "published": "2026-11-21T02:00:13+00:00",
       "thumb": "https://i.ytimg.com/vi/gBKxEjna78c/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=gBKxEjna78c",
@@ -62,7 +122,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "RT1x8q8ma7I",
@@ -77,7 +137,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "KUBNgANiicU",
@@ -92,7 +152,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "E46DqGYi3PA",
@@ -107,7 +167,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "N9371dVUFPw",
@@ -122,7 +182,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "SoMkCAg3DMI",
@@ -137,7 +197,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "ZfhlwokYmv8",
@@ -152,7 +212,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "9hDXcvZ11yA",
@@ -167,7 +227,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "kdfyC-HMOYs",
@@ -182,7 +242,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "vktqIFvhXMI",
@@ -197,7 +257,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "oaUHSYQpVAA",
@@ -227,7 +287,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "TtOoLanFzGw",
@@ -242,7 +302,7 @@
       "category": "Startups",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "duXfVLS1G3s",
@@ -257,7 +317,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "Sl8HaNqG5PU",
@@ -291,7 +351,7 @@
     },
     {
       "id": "3BPnOrySWE4",
-      "title": "Anthropic IPO: How Did It Get So Valuable, So Fast? | WSJ",
+      "title": "Anthropic IPO: How Did It Get So Valuable, So Fast?",
       "published": "2026-11-20T01:58:34+00:00",
       "thumb": "https://i.ytimg.com/vi/3BPnOrySWE4/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=3BPnOrySWE4",
@@ -302,7 +362,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "_9ka_42GxJc",
@@ -377,7 +437,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "_g_ePX-yV9E",
@@ -392,7 +452,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "wfrU_39Zxi8",
@@ -407,7 +467,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "IMOsOyAU0Gs",
@@ -422,7 +482,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "QgfiFXFrZ1U",
@@ -437,7 +497,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "cA9l7c2pQE0",
@@ -452,7 +512,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "Cy7Wz6Z4TWU",
@@ -467,7 +527,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "dtKkq7fPk6Y",
@@ -482,7 +542,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "JQOZ_Lsauik",
@@ -512,7 +572,7 @@
       "category": "Startups",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "-6NqzxjcEQI",
@@ -527,7 +587,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "YzyH0AXor2c",
@@ -542,7 +602,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "5OszlMNUZD0",
@@ -557,7 +617,7 @@
       "category": "Startups",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "kBJe4H_WobA",
@@ -572,7 +632,7 @@
       "category": "Startups",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "Lncnm91pAvk",
@@ -587,7 +647,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "YYNTzUHobU0",
@@ -602,7 +662,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "b1zUvYVXYac",
@@ -617,7 +677,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "ArJTup6HNRA",
@@ -632,7 +692,7 @@
       "category": "Startups",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "ekb5L-ml5RA",
@@ -647,7 +707,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "K8iIPRbxbaA",
@@ -662,7 +722,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "gl2U4fGTr6g",
@@ -677,7 +737,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "JyLTUUxUT_Y",
@@ -692,7 +752,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "lk1q3fVzL-Y",
@@ -707,7 +767,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "jKtW40YaZLQ",
@@ -722,7 +782,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "ijuOflcMCGo",
@@ -737,7 +797,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "g_67TmQ8lGY",
@@ -752,7 +812,7 @@
       "category": "Startups",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "y1-9yeYLJUo",
@@ -767,7 +827,7 @@
       "category": "Startups",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "tX5oNAxULSY",
@@ -782,7 +842,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "x7iwI6WfWS0",
@@ -797,7 +857,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "PbD9pVXxsYM",
@@ -812,7 +872,7 @@
       "category": "Startups",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "Yx2lgDruVaI",
@@ -827,7 +887,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "Xk96rASVKh0",
@@ -857,7 +917,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "_zIecbHpdcw",
@@ -872,7 +932,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "uND6iY2qp_c",
@@ -887,7 +947,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "rkDiNKDv3Cg",
@@ -902,7 +962,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "tIaudU3NdM4",
@@ -917,7 +977,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "GJ6PMUm5oTA",
@@ -932,7 +992,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "bOcwOqyZGNw",
@@ -962,7 +1022,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "mrEyeZy1HDw",
@@ -977,7 +1037,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "NVzgt2AEvDg",
@@ -992,7 +1052,7 @@
       "category": "Startups",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "41oW_lnS8Dc",
@@ -1007,7 +1067,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "CWdTBLsbaQs",
@@ -1022,7 +1082,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "x21EgQzfZaM",
@@ -1037,7 +1097,7 @@
       "category": "Startups",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "VoSVN7H07-Q",
@@ -1052,7 +1112,7 @@
       "category": "Startups",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "pryCaGv8wuo",
@@ -1067,7 +1127,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "vyX3aOlJIuI",
@@ -1082,7 +1142,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "UQ2xh-s2v8U",
@@ -1097,7 +1157,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "ml67cA13k4k",
@@ -1112,7 +1172,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "UDESob6_CK8",
@@ -1127,7 +1187,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "yvVX__ZEJMc",
@@ -1142,7 +1202,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "GI8H-lJvpyI",
@@ -1157,7 +1217,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "gFIF6KWmfww",
@@ -1172,7 +1232,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "CnNZmgWTt9w",
@@ -1187,7 +1247,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "z_sXLlLVUls",
@@ -1202,7 +1262,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "Wkaw03p3BrM",
@@ -1217,7 +1277,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "ZHVNTTKu9fU",
@@ -1232,7 +1292,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "HIUzrxQxTtw",
@@ -1247,7 +1307,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "9ppD9xoJNHg",
@@ -1262,7 +1322,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "O_EWbnkjXdk",
@@ -1277,7 +1337,7 @@
       "category": "AI",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "OetezHWqgTs",
@@ -1292,7 +1352,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "OXzHmgfkv0c",
@@ -1307,7 +1367,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "OPTz4Emb_ko",
@@ -1322,7 +1382,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "F1EbI6a8W5w",
@@ -1352,7 +1412,7 @@
       "category": "Markets",
       "locale": "en",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     }
   ],
   "channels": [

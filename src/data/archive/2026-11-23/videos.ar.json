@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-23",
+  "locale": "ar",
+  "kind": "daily",
+  "count": 2,
+  "videos": [
+    {
+      "id": "-OQ5luyT89w",
+      "title": "صمود عند 9000 نقطة.. هل تنجح بورصة الكويت في تجاوز ضغوط الأسواق العالمية؟ - مؤشرات الشرق",
+      "published": "2026-11-23T13:00:24+00:00",
+      "thumb": "https://i.ytimg.com/vi/-OQ5luyT89w/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-OQ5luyT89w",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-11-23"
+    },
+    {
+      "id": "NyvkucMS06I",
+      "title": "بين التفاؤل المفرط والمخاطر الهيكلية.. كيف يقرأ المحللون مستقبل أسهم التكنولوجيا؟ - شرق غرب",
+      "published": "2026-11-22T20:00:32+00:00",
+      "thumb": "https://i.ytimg.com/vi/NyvkucMS06I/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=NyvkucMS06I",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-11-23"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-23",
+  "locale": "en",
+  "kind": "daily",
+  "count": 4,
+  "videos": [
+    {
+      "id": "KYcVWXhgKBc",
+      "title": "Nvidia brought him back, and its own investigation is still running | The 8:30",
+      "published": "2026-11-23T16:11:17+00:00",
+      "thumb": "https://i.ytimg.com/vi/KYcVWXhgKBc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=KYcVWXhgKBc",
+      "live": false,
+      "sourceId": "yahoo-finance",
+      "channelId": "UCEAZeUIeJs0IjQiqTCdVSIg",
+      "channelName": "Yahoo Finance",
+      "category": "Markets",
+      "locale": "en",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-11-23"
+    },
+    {
+      "id": "RwYz8XhZiu0",
+      "title": "Why OpenAI Acquired a Biotech Startup",
+      "published": "2026-11-23T15:30:33+00:00",
+      "thumb": "https://i.ytimg.com/vi/RwYz8XhZiu0/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=RwYz8XhZiu0",
+      "live": false,
+      "sourceId": "a16z",
+      "channelId": "UC9cn0TuPq4dnbTY-CBsm8XA",
+      "channelName": "a16z",
+      "category": "Startups",
+      "locale": "en",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-11-23"
+    },
+    {
+      "id": "5ntFIBfH9yg",
+      "title": "The Nvidia CEO Situation: What You Need to Know Now | The 8:30",
+      "published": "2026-11-23T14:31:59+00:00",
+      "thumb": "https://i.ytimg.com/vi/5ntFIBfH9yg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=5ntFIBfH9yg",
+      "live": false,
+      "sourceId": "yahoo-finance",
+      "channelId": "UCEAZeUIeJs0IjQiqTCdVSIg",
+      "channelName": "Yahoo Finance",
+      "category": "Markets",
+      "locale": "en",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-11-23"
+    },
+    {
+      "id": "1jPdehG3Hms",
+      "title": "Claude AI Solved The Secret Of Black Holes",
+      "published": "2026-11-23T07:37:52+00:00",
+      "thumb": "https://i.ytimg.com/vi/1jPdehG3Hms/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=1jPdehG3Hms",
+      "live": false,
+      "sourceId": "2min",
+      "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channelName": "Two Minute Papers",
+      "category": "AI",
+      "locale": "en",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-11-23"
+    }
+  ]
+}

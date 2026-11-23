@@ -1,9 +1,39 @@
 {
-  "generatedAt": "2026-11-22T13:49:02.804Z",
+  "generatedAt": "2026-11-23T16:54:44.005Z",
   "locale": "ar",
-  "archivedVideos": 35,
-  "lastAddedAt": "2026-11-22",
+  "archivedVideos": 37,
+  "lastAddedAt": "2026-11-23",
   "videos": [
+    {
+      "id": "-OQ5luyT89w",
+      "title": "صمود عند 9000 نقطة.. هل تنجح بورصة الكويت في تجاوز ضغوط الأسواق العالمية؟ - مؤشرات الشرق",
+      "published": "2026-11-23T13:00:24+00:00",
+      "thumb": "https://i.ytimg.com/vi/-OQ5luyT89w/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-OQ5luyT89w",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-11-23"
+    },
+    {
+      "id": "NyvkucMS06I",
+      "title": "بين التفاؤل المفرط والمخاطر الهيكلية.. كيف يقرأ المحللون مستقبل أسهم التكنولوجيا؟ - شرق غرب",
+      "published": "2026-11-22T20:00:32+00:00",
+      "thumb": "https://i.ytimg.com/vi/NyvkucMS06I/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=NyvkucMS06I",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-11-23"
+    },
     {
       "id": "wJn5mB2k-qA",
       "title": "بين أزمة تقييمات التكنولوجيا في أميركا وقوة القطاع المصرفي..إلى أين تتجه أسهم الخليج؟ - مؤشرات الشرق",
@@ -122,7 +152,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "PHRXahLYpCw",
@@ -212,7 +242,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "i6xethjO9T4",
@@ -227,7 +257,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "wf8jgmoW6kA",
@@ -242,7 +272,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "KRHWwJ05wU4",
@@ -257,7 +287,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "DyctUELBdWE",
@@ -272,7 +302,7 @@
       "category": "شركات",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "ZAqhgdPz_Ng",
@@ -287,7 +317,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "Os4qyl0KPIU",
@@ -302,7 +332,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "wHWtZWeyrWM",
@@ -317,7 +347,7 @@
       "category": "تقنية",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "f7EefLltFt4",
@@ -332,7 +362,7 @@
       "category": "تقنية",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "vZza2dG20fY",
@@ -347,7 +377,7 @@
       "category": "تقنية",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "J3JQGPNAluA",
@@ -362,7 +392,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "zpK_H6rNh9I",
@@ -377,7 +407,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "sDfKlSJMWa0",
@@ -407,7 +437,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "RR0dVaY-jVw",
@@ -422,7 +452,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "5BW8OdahaJw",
@@ -437,7 +467,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "Gh9HyUwdsAU",
@@ -452,7 +482,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "h8RY5BQX9h4",
@@ -467,7 +497,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "ZqDnw4jJ9vA",
@@ -482,7 +512,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "uMnu_1E8GBk",
@@ -497,7 +527,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "trNt1ESxQDM",
@@ -512,7 +542,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     },
     {
       "id": "bEeFev_kFH4",
@@ -527,7 +557,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-22"
+      "lastSeen": "2026-11-23"
     }
   ],
   "channels": [
