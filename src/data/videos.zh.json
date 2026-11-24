@@ -1,9 +1,39 @@
 {
-  "generatedAt": "2026-11-23T16:54:52.352Z",
+  "generatedAt": "2026-11-24T16:44:09.774Z",
   "locale": "zh",
-  "archivedVideos": 34,
-  "lastAddedAt": "2026-11-22",
+  "archivedVideos": 36,
+  "lastAddedAt": "2026-11-24",
   "videos": [
+    {
+      "id": "ym0dkK-X64o",
+      "title": "NVDA风波暂告一段落后，Anthropic破发成市场新风险，次新股具体该如何操作？",
+      "published": "2026-11-24T11:40:12+00:00",
+      "thumb": "https://i.ytimg.com/vi/ym0dkK-X64o/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ym0dkK-X64o",
+      "live": false,
+      "sourceId": "us-stock-club",
+      "channelId": "UC1ZHl6yHVQh579wq89_PoEA",
+      "channelName": "美股研究社",
+      "category": "市场",
+      "locale": "zh",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "B4N76umqyvs",
+      "title": "老黄回归点燃市场情绪，超级死猫跳如约而至，但市场并未彻底扭转熊市趋势",
+      "published": "2026-11-24T01:53:17+00:00",
+      "thumb": "https://i.ytimg.com/vi/B4N76umqyvs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=B4N76umqyvs",
+      "live": false,
+      "sourceId": "us-stock-club",
+      "channelId": "UC1ZHl6yHVQh579wq89_PoEA",
+      "channelName": "美股研究社",
+      "category": "市场",
+      "locale": "zh",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
     {
       "id": "uiEEhFw1U_E",
       "title": "NVDA和SOXX纷纷回踩关键支撑，对冲基金爆仓砸出恐慌盘，未来一周准备迎接暴力死猫跳！",
@@ -17,7 +47,7 @@
       "category": "市场",
       "locale": "zh",
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "uY5N3Hcu5xI",
@@ -32,7 +62,7 @@
       "category": "市场",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "7yps1krDLY0",
@@ -47,7 +77,7 @@
       "category": "市场",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "fThizkHlQq4",
@@ -62,7 +92,7 @@
       "category": "市场",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "2v9i-Bik6uI",
@@ -77,7 +107,7 @@
       "category": "市场",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "EdNn17z5vTk",
@@ -92,7 +122,7 @@
       "category": "公司",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "ZAD8voPUqtY",
@@ -107,7 +137,7 @@
       "category": "市场",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "DfyJAnIYH34",
@@ -122,7 +152,7 @@
       "category": "市场",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "ibJrd96cg0U",
@@ -137,7 +167,7 @@
       "category": "市场",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "UoabzYveKtM",
@@ -152,7 +182,7 @@
       "category": "市场",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "k3V6lKyREh8",
@@ -167,7 +197,7 @@
       "category": "公司",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "8pdnLecoLh0",
@@ -182,7 +212,7 @@
       "category": "市场",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "9allaYyUkb0",
@@ -227,7 +257,7 @@
       "category": "科技",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "pnW6Ilpjc0Q",
@@ -242,7 +272,7 @@
       "category": "公司",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "uHqD2AVdhFw",
@@ -257,7 +287,7 @@
       "category": "科技",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "U8MVEePsuM8",
@@ -272,7 +302,7 @@
       "category": "科技",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "1FKs7QnwsS4",
@@ -287,7 +317,7 @@
       "category": "科技",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "ekhjW_17ge4",
@@ -302,7 +332,7 @@
       "category": "科技",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "3iqRj_t-Yjg",
@@ -317,7 +347,7 @@
       "category": "公司",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "niH8ltShIQs",
@@ -332,7 +362,7 @@
       "category": "公司",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "qhr0xDE5BzU",
@@ -347,7 +377,7 @@
       "category": "公司",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "aXeIgq8hANc",
@@ -362,7 +392,7 @@
       "category": "科技",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "GO1_rVMoN9o",
@@ -377,7 +407,7 @@
       "category": "投资",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "32JFLfvMzFE",
@@ -392,7 +422,7 @@
       "category": "投资",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "xFWqRl2Deno",
@@ -407,7 +437,7 @@
       "category": "投资",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "dPt40dUV2c0",
@@ -422,7 +452,7 @@
       "category": "投资",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "W1eVvzEPdHc",
@@ -437,7 +467,7 @@
       "category": "投资",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "JF2_rtFytBU",
@@ -452,7 +482,7 @@
       "category": "投资",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "remOzS31vqc",
@@ -467,7 +497,7 @@
       "category": "投资",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "CQCo8gugaKE",
@@ -482,7 +512,7 @@
       "category": "科技",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "270E85g-TUU",
@@ -497,7 +527,7 @@
       "category": "科技",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "Psaw3RG7s8w",
@@ -512,7 +542,7 @@
       "category": "科技",
       "locale": "zh",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     }
   ],
   "channels": [

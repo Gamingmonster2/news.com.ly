@@ -1,9 +1,99 @@
 {
-  "generatedAt": "2026-11-23T16:54:44.005Z",
+  "generatedAt": "2026-11-24T16:44:03.287Z",
   "locale": "ar",
-  "archivedVideos": 37,
-  "lastAddedAt": "2026-11-23",
+  "archivedVideos": 43,
+  "lastAddedAt": "2026-11-24",
   "videos": [
+    {
+      "id": "uXZfWLOX0-U",
+      "title": "الذهب يختبر حاجز 4 آلاف دولار.. فهل يصمد أمام ضغوط الفائدة والدولار؟ - صباح الشرق",
+      "published": "2026-11-24T13:00:20+00:00",
+      "thumb": "https://i.ytimg.com/vi/uXZfWLOX0-U/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=uXZfWLOX0-U",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "dDU5_ekHQqY",
+      "title": "عودة هوانج تعيد الزخم لـ\"إنفيديا\".. فهل تقود انتعاشة التكنولوجيا؟ - صباح الشرق",
+      "published": "2026-11-24T11:15:05+00:00",
+      "thumb": "https://i.ytimg.com/vi/dDU5_ekHQqY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=dDU5_ekHQqY",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "pKhPlaCjHJs",
+      "title": "إنفيديا تقفز سوقيا.. وعودة هوانج تفتح ملف الحوكمة والقيادة - صباح الشرق",
+      "published": "2026-11-24T10:30:35+00:00",
+      "thumb": "https://i.ytimg.com/vi/pKhPlaCjHJs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=pKhPlaCjHJs",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "GLZql6RaQAE",
+      "title": "ما الأسباب الحقيقية لتقلبات قطاع الذكاء الاصطناعي؟ - جلسة المساء",
+      "published": "2026-11-24T08:00:38+00:00",
+      "thumb": "https://i.ytimg.com/vi/GLZql6RaQAE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=GLZql6RaQAE",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "6Nk-0Sbxabc",
+      "title": "رحلة نحو 4000 دولار أم انكسار جديد؟.. هل ينجح الذهب في مواجهة ضغوط الفيدرالي؟ - شرق غرب",
+      "published": "2026-11-23T21:00:09+00:00",
+      "thumb": "https://i.ytimg.com/vi/6Nk-0Sbxabc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=6Nk-0Sbxabc",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "vbONOV0MES4",
+      "title": "موقع تهريب نفط في العراق",
+      "published": "2026-11-23T20:20:22+00:00",
+      "thumb": "https://i.ytimg.com/vi/vbONOV0MES4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vbONOV0MES4",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
     {
       "id": "-OQ5luyT89w",
       "title": "صمود عند 9000 نقطة.. هل تنجح بورصة الكويت في تجاوز ضغوط الأسواق العالمية؟ - مؤشرات الشرق",
@@ -152,7 +242,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "PHRXahLYpCw",
@@ -242,7 +332,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "i6xethjO9T4",
@@ -257,7 +347,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "wf8jgmoW6kA",
@@ -272,7 +362,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "KRHWwJ05wU4",
@@ -287,7 +377,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "DyctUELBdWE",
@@ -317,7 +407,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "Os4qyl0KPIU",
@@ -332,7 +422,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "wHWtZWeyrWM",
@@ -347,7 +437,7 @@
       "category": "تقنية",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "f7EefLltFt4",
@@ -362,7 +452,7 @@
       "category": "تقنية",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "vZza2dG20fY",
@@ -377,7 +467,7 @@
       "category": "تقنية",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "J3JQGPNAluA",
@@ -392,7 +482,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "zpK_H6rNh9I",
@@ -407,7 +497,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "sDfKlSJMWa0",
@@ -437,7 +527,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "RR0dVaY-jVw",
@@ -452,7 +542,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "5BW8OdahaJw",
@@ -467,7 +557,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "Gh9HyUwdsAU",
@@ -482,7 +572,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "h8RY5BQX9h4",
@@ -497,7 +587,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "ZqDnw4jJ9vA",
@@ -512,7 +602,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "uMnu_1E8GBk",
@@ -527,7 +617,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "trNt1ESxQDM",
@@ -542,7 +632,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "bEeFev_kFH4",
@@ -557,7 +647,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     }
   ],
   "channels": [

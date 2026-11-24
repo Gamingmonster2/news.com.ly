@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-24",
+  "locale": "zh",
+  "kind": "daily",
+  "count": 2,
+  "videos": [
+    {
+      "id": "ym0dkK-X64o",
+      "title": "NVDA风波暂告一段落后，Anthropic破发成市场新风险，次新股具体该如何操作？",
+      "published": "2026-11-24T11:40:12+00:00",
+      "thumb": "https://i.ytimg.com/vi/ym0dkK-X64o/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ym0dkK-X64o",
+      "live": false,
+      "sourceId": "us-stock-club",
+      "channelId": "UC1ZHl6yHVQh579wq89_PoEA",
+      "channelName": "美股研究社",
+      "category": "市场",
+      "locale": "zh",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "B4N76umqyvs",
+      "title": "老黄回归点燃市场情绪，超级死猫跳如约而至，但市场并未彻底扭转熊市趋势",
+      "published": "2026-11-24T01:53:17+00:00",
+      "thumb": "https://i.ytimg.com/vi/B4N76umqyvs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=B4N76umqyvs",
+      "live": false,
+      "sourceId": "us-stock-club",
+      "channelId": "UC1ZHl6yHVQh579wq89_PoEA",
+      "channelName": "美股研究社",
+      "category": "市场",
+      "locale": "zh",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    }
+  ]
+}

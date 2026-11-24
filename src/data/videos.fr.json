@@ -1,9 +1,219 @@
 {
-  "generatedAt": "2026-11-23T16:54:50.864Z",
+  "generatedAt": "2026-11-24T16:44:09.119Z",
   "locale": "fr",
-  "archivedVideos": 70,
-  "lastAddedAt": "2026-11-23",
+  "archivedVideos": 84,
+  "lastAddedAt": "2026-11-24",
   "videos": [
+    {
+      "id": "iksOT7LB3uw",
+      "title": "Mythomètre : \"L'inflation est à nos portes\", FAUX répond Florian Ielpo",
+      "published": "2026-11-24T16:10:53+00:00",
+      "thumb": "https://i.ytimg.com/vi/iksOT7LB3uw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=iksOT7LB3uw",
+      "live": false,
+      "sourceId": "bfm",
+      "channelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+      "channelName": "BFM Business",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "PDKnz2A5wKA",
+      "title": "L'éco du monde : Le dollar monte encore, au plus haut depuis mars 2025",
+      "published": "2026-11-24T15:39:17+00:00",
+      "thumb": "https://i.ytimg.com/vi/PDKnz2A5wKA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=PDKnz2A5wKA",
+      "live": false,
+      "sourceId": "bfm",
+      "channelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+      "channelName": "BFM Business",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "rA8znobh31g",
+      "title": "Crise de la Tech : Le violent rebond des semi-conducteurs est-il un piège ?",
+      "published": "2026-11-24T15:23:56+00:00",
+      "thumb": "https://i.ytimg.com/vi/rA8znobh31g/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rA8znobh31g",
+      "live": false,
+      "sourceId": "bourse-direct",
+      "channelId": "UC2ZihF4dofkdGCWLJ2PydWA",
+      "channelName": "Bourse Direct",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "VGDJZS2cOzc",
+      "title": "Vers une fusion SpaceX / Tesla : \"Une opération hors normes\", annonce Franklin Pichard",
+      "published": "2026-11-24T15:12:13+00:00",
+      "thumb": "https://i.ytimg.com/vi/VGDJZS2cOzc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=VGDJZS2cOzc",
+      "live": false,
+      "sourceId": "bfm",
+      "channelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+      "channelName": "BFM Business",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "kWlsFjyCPyQ",
+      "title": "Retour du patron de Nvidia : \"On a toutes les pièces rassemblées pour un gros scandale\"",
+      "published": "2026-11-24T15:03:17+00:00",
+      "thumb": "https://i.ytimg.com/vi/kWlsFjyCPyQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=kWlsFjyCPyQ",
+      "live": false,
+      "sourceId": "bfm",
+      "channelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+      "channelName": "BFM Business",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "tmbCGXSAD-k",
+      "title": "Le retour de Jensen Huang chez Nvidia dope les Bourses mondiales",
+      "published": "2026-11-24T13:57:06+00:00",
+      "thumb": "https://i.ytimg.com/vi/tmbCGXSAD-k/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=tmbCGXSAD-k",
+      "live": false,
+      "sourceId": "euronews-fr",
+      "channelId": "UCW2QcKZiU8aUGg4yxCIditg",
+      "channelName": "Euronews français",
+      "category": "Économie",
+      "locale": "fr",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "IQ0q6I_H3J8",
+      "title": "Le retour de Jensen Huang chez Nvidia dope les Bourses mondiales",
+      "published": "2026-11-24T13:51:09+00:00",
+      "thumb": "https://i.ytimg.com/vi/IQ0q6I_H3J8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=IQ0q6I_H3J8",
+      "live": false,
+      "sourceId": "euronews-fr",
+      "channelId": "UCW2QcKZiU8aUGg4yxCIditg",
+      "channelName": "Euronews français",
+      "category": "Économie",
+      "locale": "fr",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "wTUKYIdxbbk",
+      "title": "Meta et OpenAI alertent le même jour sur la superintelligence.",
+      "published": "2026-11-24T12:05:18+00:00",
+      "thumb": "https://i.ytimg.com/vi/wTUKYIdxbbk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=wTUKYIdxbbk",
+      "live": false,
+      "sourceId": "cryptoast",
+      "channelId": "UCD9yJ3yOv6hCMeYLYAVi7zw",
+      "channelName": "Cryptoast",
+      "category": "Crypto",
+      "locale": "fr",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "OwTbr2XdV28",
+      "title": "Les MATHÉMATICIENS de DEMAIN seront-ils des PILOTES D’IA ?",
+      "published": "2026-11-24T11:00:22+00:00",
+      "thumb": "https://i.ytimg.com/vi/OwTbr2XdV28/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=OwTbr2XdV28",
+      "live": false,
+      "sourceId": "franceculture",
+      "channelId": "UCd5DKToXYTKAQ6khzewww2g",
+      "channelName": "France Culture",
+      "category": "IA",
+      "locale": "fr",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "Myan1gBVG-g",
+      "title": "Retour de Jensen Huang chez Nvidia: les employés lui offrent une ovation debout",
+      "published": "2026-11-24T10:58:44+00:00",
+      "thumb": "https://i.ytimg.com/vi/Myan1gBVG-g/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Myan1gBVG-g",
+      "live": false,
+      "sourceId": "euronews-fr",
+      "channelId": "UCW2QcKZiU8aUGg4yxCIditg",
+      "channelName": "Euronews français",
+      "category": "Économie",
+      "locale": "fr",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "eF2Ge7fqoKA",
+      "title": "Retour de Jensen Huang chez Nvidia: les employés lui offrent une ovation debout",
+      "published": "2026-11-24T10:57:27+00:00",
+      "thumb": "https://i.ytimg.com/vi/eF2Ge7fqoKA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=eF2Ge7fqoKA",
+      "live": false,
+      "sourceId": "euronews-fr",
+      "channelId": "UCW2QcKZiU8aUGg4yxCIditg",
+      "channelName": "Euronews français",
+      "category": "Économie",
+      "locale": "fr",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "_bQe41pH_yI",
+      "title": "Sanofi va racheter Insmed pour 37,6 milliards d’euros",
+      "published": "2026-11-24T07:54:00+00:00",
+      "thumb": "https://i.ytimg.com/vi/_bQe41pH_yI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=_bQe41pH_yI",
+      "live": false,
+      "sourceId": "bfm",
+      "channelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+      "channelName": "BFM Business",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "PVtVosjj0SI",
+      "title": "L’EdTech Pearltrees lance un assistant IA pour l'éducation nationale",
+      "published": "2026-11-24T07:38:32+00:00",
+      "thumb": "https://i.ytimg.com/vi/PVtVosjj0SI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=PVtVosjj0SI",
+      "live": false,
+      "sourceId": "bfm",
+      "channelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+      "channelName": "BFM Business",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
+    {
+      "id": "SlEtBoSD3f4",
+      "title": "Onze jours après son départ, Jensen Huang reprend les commandes de NVIDIA.",
+      "published": "2026-11-23T18:22:09+00:00",
+      "thumb": "https://i.ytimg.com/vi/SlEtBoSD3f4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=SlEtBoSD3f4",
+      "live": false,
+      "sourceId": "cryptoast",
+      "channelId": "UCD9yJ3yOv6hCMeYLYAVi7zw",
+      "channelName": "Cryptoast",
+      "category": "Crypto",
+      "locale": "fr",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-24"
+    },
     {
       "id": "KkWQT3k5FKM",
       "title": "\"Un scénario Netflix\" : Pourquoi le retour de Jensen Huang chez Nvidia est-il aussi spectaculaire ?",
@@ -122,7 +332,7 @@
       "category": "IA",
       "locale": "fr",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "HO4-9tKIpuY",
@@ -182,7 +392,7 @@
       "category": "Tech",
       "locale": "fr",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "vTXaIISY4Qw",
@@ -197,7 +407,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "KnzvGaPWN6A",
@@ -227,7 +437,7 @@
       "category": "Tech",
       "locale": "fr",
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "jXYcNOAbExw",
@@ -362,7 +572,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "typV8lIG4Y4",
@@ -422,7 +632,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "3EgrGcTfuM0",
@@ -497,7 +707,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "-Bzecu6_85w",
@@ -512,7 +722,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "S-l2Iemp1pM",
@@ -527,7 +737,7 @@
       "category": "Tech",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "6y5RM8QiFkc",
@@ -557,7 +767,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "DzuliMiMTL8",
@@ -572,7 +782,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "8Ry-w1NyT0M",
@@ -587,7 +797,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "km8kH-ZHm94",
@@ -602,7 +812,7 @@
       "category": "Économie",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "wJzTFSwO9Lc",
@@ -617,7 +827,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "jUf9ncoV7WY",
@@ -632,7 +842,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "WfPY6RLJD9A",
@@ -647,7 +857,7 @@
       "category": "Tech",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "_w_qPsZayug",
@@ -662,7 +872,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "gj02eb619B4",
@@ -677,7 +887,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "aDOI0c3NYEk",
@@ -692,7 +902,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "40L37LYIIkw",
@@ -707,7 +917,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "sH8SfTqNbdI",
@@ -722,7 +932,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "al6N6dikUDA",
@@ -782,7 +992,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "OD92eq1H8sc",
@@ -797,7 +1007,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "rGBOLw_1etQ",
@@ -812,7 +1022,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "MEDuRo7ZN_Q",
@@ -827,7 +1037,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "01pBfcddm_s",
@@ -842,7 +1052,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "h_L370maUpE",
@@ -872,7 +1082,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "KxwvhTi7KOM",
@@ -887,7 +1097,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "3bMcFQNhkYI",
@@ -902,7 +1112,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "KQmVe9EjY0A",
@@ -917,7 +1127,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "bAt1bgFItB8",
@@ -932,7 +1142,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "daP70qUL3NI",
@@ -947,7 +1157,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "uRfXlhyI-8g",
@@ -962,7 +1172,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "lZWvJOO7li4",
@@ -977,7 +1187,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "hSi-qyQLscg",
@@ -992,7 +1202,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "OVsVRbNcpu0",
@@ -1007,7 +1217,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "2ve0i846N6E",
@@ -1022,7 +1232,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "jo-8Js1-f08",
@@ -1037,7 +1247,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     },
     {
       "id": "zkmRin0O3l8",
@@ -1052,7 +1262,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-23"
+      "lastSeen": "2026-11-24"
     }
   ],
   "channels": [
