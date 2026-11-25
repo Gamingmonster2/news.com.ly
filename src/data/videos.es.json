@@ -1,9 +1,114 @@
 {
-  "generatedAt": "2026-11-24T16:44:14.790Z",
+  "generatedAt": "2026-11-25T16:30:53.697Z",
   "locale": "es",
-  "archivedVideos": 55,
-  "lastAddedAt": "2026-11-24",
+  "archivedVideos": 62,
+  "lastAddedAt": "2026-11-25",
   "videos": [
+    {
+      "id": "gakls3oRg3w",
+      "title": "Inflación y el dólar, Shark Ninja, Citi en Venezuela, Kaszek y LEO",
+      "published": "2026-11-25T14:39:17+00:00",
+      "thumb": "https://i.ytimg.com/vi/gakls3oRg3w/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=gakls3oRg3w",
+      "live": false,
+      "sourceId": "bloomberg-linea",
+      "channelId": "UCt4iMhUHxnKfxJXIW36Y4Rw",
+      "channelName": "Bloomberg Línea",
+      "category": "Mercados",
+      "locale": "es",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "8iptPI2IvBk",
+      "title": "Laporta: “Le tenemos que pedir royalties al Real Madrid por promocionar su imagen a costa del Barça”",
+      "published": "2026-11-25T12:35:23+00:00",
+      "thumb": "https://i.ytimg.com/vi/8iptPI2IvBk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8iptPI2IvBk",
+      "live": false,
+      "sourceId": "lavanguardia",
+      "channelId": "UClLLRs_mFTsNT5U-DqTYAGg",
+      "channelName": "La Vanguardia",
+      "category": "Empresas",
+      "locale": "es",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "MGv_JAOGnHs",
+      "title": "El dólar se trepa, la violencia recrudece, el riesgo país empeora y el Nasdaq sigue hundido",
+      "published": "2026-11-25T10:00:20+00:00",
+      "thumb": "https://i.ytimg.com/vi/MGv_JAOGnHs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=MGv_JAOGnHs",
+      "live": false,
+      "sourceId": "bloomberg-linea",
+      "channelId": "UCt4iMhUHxnKfxJXIW36Y4Rw",
+      "channelName": "Bloomberg Línea",
+      "category": "Mercados",
+      "locale": "es",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "nxPg-dOsU1k",
+      "title": "EMAE de septiembre en rojo y Despegar se abre a ChatGPT y a Meta mientras otros se resisten",
+      "published": "2026-11-25T08:00:18+00:00",
+      "thumb": "https://i.ytimg.com/vi/nxPg-dOsU1k/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=nxPg-dOsU1k",
+      "live": false,
+      "sourceId": "bloomberg-linea",
+      "channelId": "UCt4iMhUHxnKfxJXIW36Y4Rw",
+      "channelName": "Bloomberg Línea",
+      "category": "Mercados",
+      "locale": "es",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "Bn1Myonu-jE",
+      "title": "MXN$19.46 por dólar: Peso mexicano cae a peor nivel en 18 meses tras dato de inflación",
+      "published": "2026-11-25T03:15:27+00:00",
+      "thumb": "https://i.ytimg.com/vi/Bn1Myonu-jE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Bn1Myonu-jE",
+      "live": false,
+      "sourceId": "bloomberg-linea",
+      "channelId": "UCt4iMhUHxnKfxJXIW36Y4Rw",
+      "channelName": "Bloomberg Línea",
+      "category": "Mercados",
+      "locale": "es",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "-7x_lWLUV0M",
+      "title": "La subida del dólar en Colombia sería la antesala de una fuerte caída",
+      "published": "2026-11-24T20:02:37+00:00",
+      "thumb": "https://i.ytimg.com/vi/-7x_lWLUV0M/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-7x_lWLUV0M",
+      "live": false,
+      "sourceId": "bloomberg-linea",
+      "channelId": "UCt4iMhUHxnKfxJXIW36Y4Rw",
+      "channelName": "Bloomberg Línea",
+      "category": "Mercados",
+      "locale": "es",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "WmJltU58xAw",
+      "title": "¿Milei será reelegido en 2027? Las probabilidades que le asigna el mercado",
+      "published": "2026-11-24T18:26:17+00:00",
+      "thumb": "https://i.ytimg.com/vi/WmJltU58xAw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=WmJltU58xAw",
+      "live": false,
+      "sourceId": "bloomberg-linea",
+      "channelId": "UCt4iMhUHxnKfxJXIW36Y4Rw",
+      "channelName": "Bloomberg Línea",
+      "category": "Mercados",
+      "locale": "es",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
     {
       "id": "ohpQL7tjpWg",
       "title": "Jensen Huang vuelve a Nvidia; México anota su mayor crecimiento",
@@ -17,7 +122,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "4QuBdEHQf5M",
@@ -32,7 +137,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "uYi-tYhEghI",
@@ -77,7 +182,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "e5319249S-E",
@@ -92,7 +197,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "fYCyICn7dAQ",
@@ -107,7 +212,7 @@
       "category": "Cripto",
       "locale": "es",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "1wzKGhpjalw",
@@ -122,7 +227,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "zQGih5SLDSA",
@@ -302,7 +407,7 @@
       "category": "Cripto",
       "locale": "es",
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "Na93akmBJwQ",
@@ -332,7 +437,7 @@
       "category": "Cripto",
       "locale": "es",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "rZIavEP7nL8",
@@ -452,7 +557,7 @@
       "category": "Cripto",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "P-_cxIqVt5c",
@@ -467,7 +572,7 @@
       "category": "Cripto",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "lldVOtKA5Dk",
@@ -482,7 +587,7 @@
       "category": "Cripto",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "OZiQ7NWrIXQ",
@@ -497,7 +602,7 @@
       "category": "Cripto",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "xpA5UOxs_FM",
@@ -512,7 +617,7 @@
       "category": "Cripto",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "akGb2Ef13hE",
@@ -527,7 +632,7 @@
       "category": "Cripto",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "M6jA3aR9x3c",
@@ -602,7 +707,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "-f8YiWud-Bo",
@@ -617,7 +722,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "qIjbjskIePw",
@@ -632,7 +737,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "zNsdE_tdqRY",
@@ -647,7 +752,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "krI_GAgjjQU",
@@ -662,7 +767,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "2bDz8kW24Ok",
@@ -677,7 +782,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "NZxkIWeLJ0g",
@@ -692,7 +797,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "KQ9C01iJ5uI",
@@ -707,7 +812,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "e8K3AeCLdoo",
@@ -722,7 +827,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "xsUcge6mE10",
@@ -737,7 +842,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "Ms5p9ez4Kwg",
@@ -752,7 +857,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "s_9tTELQFSA",
@@ -767,7 +872,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "rhwMTztn60k",
@@ -782,7 +887,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "OLkCdjK0S8I",
@@ -797,7 +902,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "f5qPmMsODAA",
@@ -812,7 +917,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "IzlRoDyiUd4",
@@ -827,7 +932,7 @@
       "category": "Mercados",
       "locale": "es",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     }
   ],
   "channels": [

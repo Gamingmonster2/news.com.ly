@@ -1,9 +1,144 @@
 {
-  "generatedAt": "2026-11-24T16:44:09.119Z",
+  "generatedAt": "2026-11-25T16:30:48.417Z",
   "locale": "fr",
-  "archivedVideos": 84,
-  "lastAddedAt": "2026-11-24",
+  "archivedVideos": 93,
+  "lastAddedAt": "2026-11-25",
   "videos": [
+    {
+      "id": "B_gy8gHGUqk",
+      "title": "Mythomètre : \"De bonnes nouvelles pour redonner confiance aux investisseurs\", FAUX répond David Kruk",
+      "published": "2026-11-25T16:16:29+00:00",
+      "thumb": "https://i.ytimg.com/vi/B_gy8gHGUqk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=B_gy8gHGUqk",
+      "live": false,
+      "sourceId": "bfm",
+      "channelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+      "channelName": "BFM Business",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "lsPNpPPmaGk",
+      "title": "Une ville pour les robots, les taxis aériens et l'investissement numérique",
+      "published": "2026-11-25T14:00:31+00:00",
+      "thumb": "https://i.ytimg.com/vi/lsPNpPPmaGk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=lsPNpPPmaGk",
+      "live": false,
+      "sourceId": "euronews-fr",
+      "channelId": "UCW2QcKZiU8aUGg4yxCIditg",
+      "channelName": "Euronews français",
+      "category": "Économie",
+      "locale": "fr",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "_96b3Kf5lF8",
+      "title": "Pourquoi sommes-nous accros à l’IA ?",
+      "published": "2026-11-25T14:00:09+00:00",
+      "thumb": "https://i.ytimg.com/vi/_96b3Kf5lF8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=_96b3Kf5lF8",
+      "live": false,
+      "sourceId": "franceculture",
+      "channelId": "UCd5DKToXYTKAQ6khzewww2g",
+      "channelName": "France Culture",
+      "category": "IA",
+      "locale": "fr",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "IsKB2CTw4rI",
+      "title": "Trésorerie d’entreprise : comment la protéger ?",
+      "published": "2026-11-25T10:35:30+00:00",
+      "thumb": "https://i.ytimg.com/vi/IsKB2CTw4rI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=IsKB2CTw4rI",
+      "live": false,
+      "sourceId": "bfm",
+      "channelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+      "channelName": "BFM Business",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "aKpjUOMeMjY",
+      "title": "Automobile : BYD veut produire en France pour accélérer sa conquête du marché européen",
+      "published": "2026-11-25T07:47:19+00:00",
+      "thumb": "https://i.ytimg.com/vi/aKpjUOMeMjY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=aKpjUOMeMjY",
+      "live": false,
+      "sourceId": "euronews-fr",
+      "channelId": "UCW2QcKZiU8aUGg4yxCIditg",
+      "channelName": "Euronews français",
+      "category": "Économie",
+      "locale": "fr",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "m5MX_qWcTHQ",
+      "title": "Automobile : BYD veut produire en France pour accélérer sa conquête du marché européen",
+      "published": "2026-11-25T07:41:50+00:00",
+      "thumb": "https://i.ytimg.com/vi/m5MX_qWcTHQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=m5MX_qWcTHQ",
+      "live": false,
+      "sourceId": "euronews-fr",
+      "channelId": "UCW2QcKZiU8aUGg4yxCIditg",
+      "channelName": "Euronews français",
+      "category": "Économie",
+      "locale": "fr",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "6HhELjbSvBE",
+      "title": "\"On fait 60% de notre business dans les points de vente\" : L'interview du DG du PMU",
+      "published": "2026-11-25T07:38:53+00:00",
+      "thumb": "https://i.ytimg.com/vi/6HhELjbSvBE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=6HhELjbSvBE",
+      "live": false,
+      "sourceId": "bfm",
+      "channelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+      "channelName": "BFM Business",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "drcPv8NnYqs",
+      "title": "Sanofi : un pari à 41 milliards de dollars",
+      "published": "2026-11-25T07:19:34+00:00",
+      "thumb": "https://i.ytimg.com/vi/drcPv8NnYqs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=drcPv8NnYqs",
+      "live": false,
+      "sourceId": "bfm",
+      "channelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+      "channelName": "BFM Business",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "m8fbwHNpMYI",
+      "title": "L'IA peut-elle faire chuter Bitcoin ?",
+      "published": "2026-11-24T17:45:46+00:00",
+      "thumb": "https://i.ytimg.com/vi/m8fbwHNpMYI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=m8fbwHNpMYI",
+      "live": false,
+      "sourceId": "cryptoast",
+      "channelId": "UCD9yJ3yOv6hCMeYLYAVi7zw",
+      "channelName": "Cryptoast",
+      "category": "Crypto",
+      "locale": "fr",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
     {
       "id": "iksOT7LB3uw",
       "title": "Mythomètre : \"L'inflation est à nos portes\", FAUX répond Florian Ielpo",
@@ -47,7 +182,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "VGDJZS2cOzc",
@@ -122,7 +257,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "OwTbr2XdV28",
@@ -137,7 +272,7 @@
       "category": "IA",
       "locale": "fr",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "Myan1gBVG-g",
@@ -212,7 +347,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "KkWQT3k5FKM",
@@ -332,7 +467,7 @@
       "category": "IA",
       "locale": "fr",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "HO4-9tKIpuY",
@@ -392,7 +527,7 @@
       "category": "Tech",
       "locale": "fr",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "vTXaIISY4Qw",
@@ -407,7 +542,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "KnzvGaPWN6A",
@@ -437,7 +572,7 @@
       "category": "Tech",
       "locale": "fr",
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "jXYcNOAbExw",
@@ -572,7 +707,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "typV8lIG4Y4",
@@ -632,7 +767,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "3EgrGcTfuM0",
@@ -707,7 +842,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "-Bzecu6_85w",
@@ -722,7 +857,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "S-l2Iemp1pM",
@@ -737,7 +872,7 @@
       "category": "Tech",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "6y5RM8QiFkc",
@@ -767,7 +902,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "DzuliMiMTL8",
@@ -782,7 +917,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "8Ry-w1NyT0M",
@@ -797,7 +932,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "km8kH-ZHm94",
@@ -812,7 +947,7 @@
       "category": "Économie",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "wJzTFSwO9Lc",
@@ -827,7 +962,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "jUf9ncoV7WY",
@@ -842,7 +977,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "WfPY6RLJD9A",
@@ -872,7 +1007,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "gj02eb619B4",
@@ -887,7 +1022,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "aDOI0c3NYEk",
@@ -902,7 +1037,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "40L37LYIIkw",
@@ -917,7 +1052,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "sH8SfTqNbdI",
@@ -992,7 +1127,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "OD92eq1H8sc",
@@ -1007,7 +1142,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "rGBOLw_1etQ",
@@ -1022,7 +1157,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "MEDuRo7ZN_Q",
@@ -1037,7 +1172,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "01pBfcddm_s",
@@ -1052,7 +1187,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "h_L370maUpE",
@@ -1082,7 +1217,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "KxwvhTi7KOM",
@@ -1097,7 +1232,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "3bMcFQNhkYI",
@@ -1112,7 +1247,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "KQmVe9EjY0A",
@@ -1127,7 +1262,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "bAt1bgFItB8",
@@ -1142,7 +1277,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "daP70qUL3NI",
@@ -1157,7 +1292,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "uRfXlhyI-8g",
@@ -1172,7 +1307,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "lZWvJOO7li4",
@@ -1187,7 +1322,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "hSi-qyQLscg",
@@ -1202,7 +1337,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "OVsVRbNcpu0",
@@ -1217,7 +1352,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "2ve0i846N6E",
@@ -1232,7 +1367,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "jo-8Js1-f08",
@@ -1247,7 +1382,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "zkmRin0O3l8",
@@ -1262,7 +1397,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     }
   ],
   "channels": [

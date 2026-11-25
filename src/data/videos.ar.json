@@ -1,9 +1,129 @@
 {
-  "generatedAt": "2026-11-24T16:44:03.287Z",
+  "generatedAt": "2026-11-25T16:30:44.596Z",
   "locale": "ar",
-  "archivedVideos": 43,
-  "lastAddedAt": "2026-11-24",
+  "archivedVideos": 51,
+  "lastAddedAt": "2026-11-25",
   "videos": [
+    {
+      "id": "WiL_hMBVHOY",
+      "title": "لقاء خاص مع وكيل وزارة الاستثمار السعودية للشؤون الاقتصادية - أسواق الشرق",
+      "published": "2026-11-25T14:39:36+00:00",
+      "thumb": "https://i.ytimg.com/vi/WiL_hMBVHOY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=WiL_hMBVHOY",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "_y324C4kQWI",
+      "title": "هل تكشف أزمة \"إنفيديا\" خللا هيكليا في \"وول ستريت\"؟ - صباح الشرق",
+      "published": "2026-11-25T14:00:13+00:00",
+      "thumb": "https://i.ytimg.com/vi/_y324C4kQWI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=_y324C4kQWI",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "jw5079s2Cbo",
+      "title": "هل يفقد الذهب جاذبيته كملاذ آمن أمام سندات الخزانة؟ - صباح الشرق",
+      "published": "2026-11-25T13:00:01+00:00",
+      "thumb": "https://i.ytimg.com/vi/jw5079s2Cbo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=jw5079s2Cbo",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "O5ykFZuaDZw",
+      "title": "هل تمهد خسائر التكنولوجيا لانتعاشة جديدة في وول ستريت؟ - صباح الشرق",
+      "published": "2026-11-25T11:00:35+00:00",
+      "thumb": "https://i.ytimg.com/vi/O5ykFZuaDZw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=O5ykFZuaDZw",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "4Z6bhjMhmzc",
+      "title": "كيف يتم النظر لتحركات شركات الطيران السعودي في المنطقة للتكيف مع المخاطر الأمنية؟ - أسواق الشرق",
+      "published": "2026-11-25T09:00:14+00:00",
+      "thumb": "https://i.ytimg.com/vi/4Z6bhjMhmzc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=4Z6bhjMhmzc",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "B3yYMunfVEM",
+      "title": "ماذا يحدث في أسواق الذهب؟ وإلى أين تتجه الأسعار؟ - جلسة المساء",
+      "published": "2026-11-24T23:00:01+00:00",
+      "thumb": "https://i.ytimg.com/vi/B3yYMunfVEM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=B3yYMunfVEM",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "xVFI3A_gj0g",
+      "title": "هل تعود أسهم التكنولوجيا للصعود في وول ستريت؟ وما الذي ينتظر المستثمرين؟ - جلسة المساء",
+      "published": "2026-11-24T22:00:38+00:00",
+      "thumb": "https://i.ytimg.com/vi/xVFI3A_gj0g/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=xVFI3A_gj0g",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "Z2tbuVmDSyI",
+      "title": "جدة تطرح فرصا لتطوير الشواطئ وتحفيز استثمار الأراضي البيضاء.. التفاصيل الكاملة - أسواق الشرق",
+      "published": "2026-11-24T21:00:31+00:00",
+      "thumb": "https://i.ytimg.com/vi/Z2tbuVmDSyI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Z2tbuVmDSyI",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-11-25"
+    },
     {
       "id": "uXZfWLOX0-U",
       "title": "الذهب يختبر حاجز 4 آلاف دولار.. فهل يصمد أمام ضغوط الفائدة والدولار؟ - صباح الشرق",
@@ -242,7 +362,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "PHRXahLYpCw",
@@ -332,7 +452,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "i6xethjO9T4",
@@ -347,7 +467,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "wf8jgmoW6kA",
@@ -362,7 +482,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "KRHWwJ05wU4",
@@ -377,7 +497,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "DyctUELBdWE",
@@ -407,7 +527,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "Os4qyl0KPIU",
@@ -422,7 +542,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "wHWtZWeyrWM",
@@ -437,7 +557,7 @@
       "category": "تقنية",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "f7EefLltFt4",
@@ -452,7 +572,7 @@
       "category": "تقنية",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "vZza2dG20fY",
@@ -467,7 +587,7 @@
       "category": "تقنية",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "J3JQGPNAluA",
@@ -482,7 +602,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "zpK_H6rNh9I",
@@ -497,7 +617,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "sDfKlSJMWa0",
@@ -527,7 +647,7 @@
       "category": "مال",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "RR0dVaY-jVw",
@@ -542,7 +662,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "5BW8OdahaJw",
@@ -557,7 +677,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "Gh9HyUwdsAU",
@@ -572,7 +692,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "h8RY5BQX9h4",
@@ -587,7 +707,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "ZqDnw4jJ9vA",
@@ -602,7 +722,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "uMnu_1E8GBk",
@@ -617,7 +737,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "trNt1ESxQDM",
@@ -632,7 +752,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     },
     {
       "id": "bEeFev_kFH4",
@@ -647,7 +767,7 @@
       "category": "أسواق",
       "locale": "ar",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-25"
     }
   ],
   "channels": [
