@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-26",
+  "locale": "ar",
+  "kind": "daily",
+  "count": 5,
+  "videos": [
+    {
+      "id": "DXc7MEdbt_o",
+      "title": "من الذكاء الاصطناعي إلى النمو الاقتصادي.. هل تتغير بوصلة المستثمرين؟ - صباح الشرق",
+      "published": "2026-11-26T15:00:35+00:00",
+      "thumb": "https://i.ytimg.com/vi/DXc7MEdbt_o/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=DXc7MEdbt_o",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26"
+    },
+    {
+      "id": "4o38J2G-1hs",
+      "title": "لقاء خاص مع الرئيس التنفيذي - الهيئة العامة للعقار السعودية - أسواق الشرق",
+      "published": "2026-11-26T09:00:00+00:00",
+      "thumb": "https://i.ytimg.com/vi/4o38J2G-1hs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=4o38J2G-1hs",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26"
+    },
+    {
+      "id": "ywknqTGr6c8",
+      "title": "ما وراء تراجعات مؤشرات السوق السعودي؟ - أسواق الشرق",
+      "published": "2026-11-25T23:00:29+00:00",
+      "thumb": "https://i.ytimg.com/vi/ywknqTGr6c8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ywknqTGr6c8",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26"
+    },
+    {
+      "id": "D4pfAr0yuXs",
+      "title": "سلسلة حكاية عملة الريال القطري - اقتصاد العرب",
+      "published": "2026-11-25T21:34:16+00:00",
+      "thumb": "https://i.ytimg.com/vi/D4pfAr0yuXs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=D4pfAr0yuXs",
+      "live": false,
+      "sourceId": "arab-economy",
+      "channelId": "UCTU1fcYYFmMWb0dnJ8ui5ag",
+      "channelName": "اقتصاد العرب",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26"
+    },
+    {
+      "id": "UE6TWyhJgeg",
+      "title": "هل يسرق الذكاء الاصطناعي بجوجل جمهور المواقع الإلكترونية؟",
+      "published": "2026-11-25T20:50:56+00:00",
+      "thumb": "https://i.ytimg.com/vi/UE6TWyhJgeg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=UE6TWyhJgeg",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26"
+    }
+  ]
+}
