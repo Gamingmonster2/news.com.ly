@@ -1,9 +1,189 @@
 {
-  "generatedAt": "2026-11-26T16:03:40.499Z",
+  "generatedAt": "2026-11-27T15:51:51.419Z",
   "locale": "fr",
-  "archivedVideos": 102,
-  "lastAddedAt": "2026-11-26",
+  "archivedVideos": 114,
+  "lastAddedAt": "2026-11-27",
   "videos": [
+    {
+      "id": "KUfE9IoOhoo",
+      "title": "BFM CRYPTO : Que faut-il penser de la crypto Litecoin ?",
+      "published": "2026-11-27T15:15:23+00:00",
+      "thumb": "https://i.ytimg.com/vi/KUfE9IoOhoo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=KUfE9IoOhoo",
+      "live": false,
+      "sourceId": "bfm",
+      "channelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+      "channelName": "BFM Business",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
+    {
+      "id": "ejb4tAYN5Ac",
+      "title": "En Afrique, elle crée une IA qui dépasse les géants mondiaux de la tech • FRANCE 24",
+      "published": "2026-11-27T14:34:14+00:00",
+      "thumb": "https://i.ytimg.com/vi/ejb4tAYN5Ac/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ejb4tAYN5Ac",
+      "live": false,
+      "sourceId": "france24",
+      "channelId": "UCCCPCZNChQdGa9EkATeye4g",
+      "channelName": "France 24",
+      "category": "Économie",
+      "locale": "fr",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
+    {
+      "id": "5no68G75iEU",
+      "title": "Le cluster Green Tech Valley en Autriche façonne les technologies vertes de demain",
+      "published": "2026-11-27T14:01:32+00:00",
+      "thumb": "https://i.ytimg.com/vi/5no68G75iEU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=5no68G75iEU",
+      "live": false,
+      "sourceId": "euronews-fr",
+      "channelId": "UCW2QcKZiU8aUGg4yxCIditg",
+      "channelName": "Euronews français",
+      "category": "Économie",
+      "locale": "fr",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
+    {
+      "id": "OO1n-T6Jrs4",
+      "title": "Demander à l’intelligence artificielle pour qui voter à la présidentielle 2027, une bonne idée ?",
+      "published": "2026-11-27T13:06:06+00:00",
+      "thumb": "https://i.ytimg.com/vi/OO1n-T6Jrs4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=OO1n-T6Jrs4",
+      "live": false,
+      "sourceId": "france24",
+      "channelId": "UCCCPCZNChQdGa9EkATeye4g",
+      "channelName": "France 24",
+      "category": "Économie",
+      "locale": "fr",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
+    {
+      "id": "WXdrdbbdzu4",
+      "title": "Cantal : Cette commune vend des terrains à moins de 10 euros pour attirer des habitants",
+      "published": "2026-11-27T12:32:54+00:00",
+      "thumb": "https://i.ytimg.com/vi/WXdrdbbdzu4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=WXdrdbbdzu4",
+      "live": false,
+      "sourceId": "franceinfo",
+      "channelId": "UCO6K_kkdP-lnSCiO3tPx7WA",
+      "channelName": "franceinfo",
+      "category": "Économie",
+      "locale": "fr",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
+    {
+      "id": "VEZaYFCWwaI",
+      "title": "Strasbourg : Le marché de Noël connaît à nouveau le succès",
+      "published": "2026-11-27T12:26:01+00:00",
+      "thumb": "https://i.ytimg.com/vi/VEZaYFCWwaI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=VEZaYFCWwaI",
+      "live": false,
+      "sourceId": "franceinfo",
+      "channelId": "UCO6K_kkdP-lnSCiO3tPx7WA",
+      "channelName": "franceinfo",
+      "category": "Économie",
+      "locale": "fr",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
+    {
+      "id": "LlyS99EqEZw",
+      "title": "Ce que cache l'introduction en bourse d'Anthropic",
+      "published": "2026-11-27T11:30:32+00:00",
+      "thumb": "https://i.ytimg.com/vi/LlyS99EqEZw/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=LlyS99EqEZw",
+      "live": false,
+      "sourceId": "cryptoast",
+      "channelId": "UCD9yJ3yOv6hCMeYLYAVi7zw",
+      "channelName": "Cryptoast",
+      "category": "Crypto",
+      "locale": "fr",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
+    {
+      "id": "XL1VVdqNSgQ",
+      "title": "Sidetrade : l’IA agentique, moteur de croissance ?",
+      "published": "2026-11-27T11:12:25+00:00",
+      "thumb": "https://i.ytimg.com/vi/XL1VVdqNSgQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=XL1VVdqNSgQ",
+      "live": false,
+      "sourceId": "bourse-direct",
+      "channelId": "UC2ZihF4dofkdGCWLJ2PydWA",
+      "channelName": "Bourse Direct",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
+    {
+      "id": "n-PdTcMFhjc",
+      "title": "Bourse : la tech américaine respire enfin",
+      "published": "2026-11-27T08:18:54+00:00",
+      "thumb": "https://i.ytimg.com/vi/n-PdTcMFhjc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=n-PdTcMFhjc",
+      "live": false,
+      "sourceId": "bfm",
+      "channelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+      "channelName": "BFM Business",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
+    {
+      "id": "nNMo0cOMHD4",
+      "title": "BCE : Laurence Boone prendra la tête des opérations de marché",
+      "published": "2026-11-27T07:59:27+00:00",
+      "thumb": "https://i.ytimg.com/vi/nNMo0cOMHD4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=nNMo0cOMHD4",
+      "live": false,
+      "sourceId": "bfm",
+      "channelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+      "channelName": "BFM Business",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
+    {
+      "id": "GRMdxYIlkOg",
+      "title": "L’IA au cœur du Black Friday cette année",
+      "published": "2026-11-27T07:45:30+00:00",
+      "thumb": "https://i.ytimg.com/vi/GRMdxYIlkOg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=GRMdxYIlkOg",
+      "live": false,
+      "sourceId": "bfm",
+      "channelId": "UCUsBMOIUl_ad6JUOC16DpmQ",
+      "channelName": "BFM Business",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
+    {
+      "id": "HqG-76qyq1Y",
+      "title": "«La France a fait une erreur en pensant qu'on mettrait l'économie russe à terre",
+      "published": "2026-11-26T22:48:09+00:00",
+      "thumb": "https://i.ytimg.com/vi/HqG-76qyq1Y/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=HqG-76qyq1Y",
+      "live": false,
+      "sourceId": "lefigaro",
+      "channelId": "UCCDz_XYeKWd0OIyjp95dqyQ",
+      "channelName": "Le Figaro",
+      "category": "Marchés",
+      "locale": "fr",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
     {
       "id": "7kZrVke9euc",
       "title": "L'éco du monde : IA, les banques centrales pourraient-elles voler au secours des géants du secteur ?",
@@ -47,7 +227,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "SrTfbklDUmU",
@@ -92,7 +272,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "S4U459LVCcs",
@@ -107,7 +287,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "UktKxhXcHBw",
@@ -122,7 +302,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "8hes-KOgj4Y",
@@ -182,7 +362,7 @@
       "category": "IA",
       "locale": "fr",
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "IsKB2CTw4rI",
@@ -272,7 +452,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "iksOT7LB3uw",
@@ -317,7 +497,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "VGDJZS2cOzc",
@@ -392,7 +572,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "OwTbr2XdV28",
@@ -407,7 +587,7 @@
       "category": "IA",
       "locale": "fr",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "Myan1gBVG-g",
@@ -482,7 +662,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "KkWQT3k5FKM",
@@ -662,7 +842,7 @@
       "category": "Tech",
       "locale": "fr",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "vTXaIISY4Qw",
@@ -677,7 +857,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "KnzvGaPWN6A",
@@ -707,7 +887,7 @@
       "category": "Tech",
       "locale": "fr",
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "jXYcNOAbExw",
@@ -842,7 +1022,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "typV8lIG4Y4",
@@ -902,7 +1082,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "3EgrGcTfuM0",
@@ -977,7 +1157,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "-Bzecu6_85w",
@@ -992,7 +1172,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "S-l2Iemp1pM",
@@ -1007,7 +1187,7 @@
       "category": "Tech",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "6y5RM8QiFkc",
@@ -1037,7 +1217,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "DzuliMiMTL8",
@@ -1052,7 +1232,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "8Ry-w1NyT0M",
@@ -1067,7 +1247,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "km8kH-ZHm94",
@@ -1082,7 +1262,7 @@
       "category": "Économie",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "wJzTFSwO9Lc",
@@ -1097,7 +1277,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "jUf9ncoV7WY",
@@ -1142,7 +1322,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "gj02eb619B4",
@@ -1172,7 +1352,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "40L37LYIIkw",
@@ -1262,7 +1442,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "OD92eq1H8sc",
@@ -1277,7 +1457,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "rGBOLw_1etQ",
@@ -1322,7 +1502,7 @@
       "category": "Marchés",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "h_L370maUpE",
@@ -1352,7 +1532,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "KxwvhTi7KOM",
@@ -1367,7 +1547,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "3bMcFQNhkYI",
@@ -1382,7 +1562,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "KQmVe9EjY0A",
@@ -1397,7 +1577,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "bAt1bgFItB8",
@@ -1412,7 +1592,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "daP70qUL3NI",
@@ -1427,7 +1607,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "uRfXlhyI-8g",
@@ -1442,7 +1622,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "lZWvJOO7li4",
@@ -1457,7 +1637,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "hSi-qyQLscg",
@@ -1472,7 +1652,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "OVsVRbNcpu0",
@@ -1487,7 +1667,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "2ve0i846N6E",
@@ -1502,7 +1682,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "jo-8Js1-f08",
@@ -1517,7 +1697,7 @@
       "category": "Crypto",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     },
     {
       "id": "zkmRin0O3l8",
@@ -1532,7 +1712,7 @@
       "category": "Startups",
       "locale": "fr",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-11-27"
     }
   ],
   "channels": [

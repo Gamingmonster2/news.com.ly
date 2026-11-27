@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-27",
+  "locale": "ar",
+  "kind": "daily",
+  "count": 3,
+  "videos": [
+    {
+      "id": "LjOiTxq_qfc",
+      "title": "إلى أين تتجه أسعار النفط والغاز في الأشهر المقبلة؟ - طاقة+",
+      "published": "2026-11-27T14:30:01+00:00",
+      "thumb": "https://i.ytimg.com/vi/LjOiTxq_qfc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=LjOiTxq_qfc",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
+    {
+      "id": "6N5Z9PdbASM",
+      "title": "وكيل وزارة الموارد البشرية والتنمية الاجتماعية السعودية لشؤون الاستراتيجية وتحقيق الرؤية - أسواق الش",
+      "published": "2026-11-26T22:00:27+00:00",
+      "thumb": "https://i.ytimg.com/vi/6N5Z9PdbASM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=6N5Z9PdbASM",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
+    {
+      "id": "EuJCdYDMOtI",
+      "title": "مؤشر تاسي يتجه لتسجيل خسائر للأسبوع الثاني.. ما هي الأسباب؟ - أسواق الشرق",
+      "published": "2026-11-26T18:00:36+00:00",
+      "thumb": "https://i.ytimg.com/vi/EuJCdYDMOtI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=EuJCdYDMOtI",
+      "live": false,
+      "sourceId": "asharq",
+      "channelId": "UCxjpGbfoLy6oodYdiyzQE4g",
+      "channelName": "الشرق بلومبرغ",
+      "category": "مال",
+      "locale": "ar",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    }
+  ]
+}

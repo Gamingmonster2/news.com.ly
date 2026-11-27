@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-27",
+  "locale": "en",
+  "kind": "daily",
+  "count": 4,
+  "videos": [
+    {
+      "id": "NRmW99kIYxo",
+      "title": "Everyone is mourning the AI trade, and one portfolio manager says that is healthy | The 8:30",
+      "published": "2026-11-27T14:37:28+00:00",
+      "thumb": "https://i.ytimg.com/vi/NRmW99kIYxo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=NRmW99kIYxo",
+      "live": false,
+      "sourceId": "yahoo-finance",
+      "channelId": "UCEAZeUIeJs0IjQiqTCdVSIg",
+      "channelName": "Yahoo Finance",
+      "category": "Markets",
+      "locale": "en",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
+    {
+      "id": "u6UYsl-KEoc",
+      "title": "DeepMind’s New AI Just Changed The AI Race",
+      "published": "2026-11-27T08:42:30+00:00",
+      "thumb": "https://i.ytimg.com/vi/u6UYsl-KEoc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
+      "live": false,
+      "sourceId": "2min",
+      "channelId": "UCbfYPyITQ-7l4upoX8nvctg",
+      "channelName": "Two Minute Papers",
+      "category": "AI",
+      "locale": "en",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
+    {
+      "id": "-DHM4LSPgZs",
+      "title": "What sent #Nvidia's stock soaring $950 billion in a single day? #JensenHuang #AI #firsttrade",
+      "published": "2026-11-26T19:00:33+00:00",
+      "thumb": "https://i.ytimg.com/vi/-DHM4LSPgZs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-DHM4LSPgZs",
+      "live": false,
+      "sourceId": "bi",
+      "channelId": "UCcyq283he07B7_KUX07mmtA",
+      "channelName": "Business Insider",
+      "category": "AI",
+      "locale": "en",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    },
+    {
+      "id": "EmcSeYrO7Eo",
+      "title": "The Jensen Huang Nvidia Saga: A Full Breakdown | WSJ",
+      "published": "2026-11-25T22:41:04+00:00",
+      "thumb": "https://i.ytimg.com/vi/EmcSeYrO7Eo/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=EmcSeYrO7Eo",
+      "live": false,
+      "sourceId": "wsj",
+      "channelId": "UCK7tptUDHh-RYDsdxO1-5QQ",
+      "channelName": "The Wall Street Journal",
+      "category": "Markets",
+      "locale": "en",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-11-27"
+    }
+  ]
+}
